@@ -384,5 +384,27 @@
       "cangjie-m016-three-point-body-map",
       "cangjie-m016-visual-aid-relationship"
     ]
+  },
+  "m017": {
+    "book": "因果分层分析·伊纳亚图拉",
+    "skills": [
+      "cangjie-m017-deconstruct-pair-reconstruct",
+      "cangjie-m017-depth-costs-sustainability",
+      "cangjie-m017-descend-ascend-shuttle",
+      "cangjie-m017-four-by-three-matrix",
+      "cangjie-m017-four-layers-overview",
+      "cangjie-m017-interpretive-not-predictive",
+      "cangjie-m017-layer-depth-self-check",
+      "cangjie-m017-layer-mismatch-scan",
+      "cangjie-m017-litany-is-produced",
+      "cangjie-m017-material-interest-constraint",
+      "cangjie-m017-metaphor-swap",
+      "cangjie-m017-policy-failure-layer-diagnosis",
+      "cangjie-m017-retranslate-two-versions",
+      "cangjie-m017-systemic-is-battleground-not-end",
+      "cangjie-m017-three-misreadings",
+      "cangjie-m017-workshop-participatory-layering",
+      "cangjie-m017-worldview-sets-reasonable"
+    ]
   }
 }
