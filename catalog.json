@@ -158,5 +158,24 @@
       "cangjie-m006-ten-questions-before-reading",
       "cangjie-m006-three-minute-morning-read"
     ]
+  },
+  "m007": {
+    "book": "弗朗西斯·培根《论读书》",
+    "skills": [
+      "cangjie-m007-aphorism-rhetoric-audit",
+      "cangjie-m007-four-cautions-translate",
+      "cangjie-m007-maxim-to-rule-translation",
+      "cangjie-m007-nine-skim-one-chew",
+      "cangjie-m007-no-purpose-fallback",
+      "cangjie-m007-pedantry-vs-rigor",
+      "cangjie-m007-quote-with-context",
+      "cangjie-m007-read-talk-write-triangle",
+      "cangjie-m007-subject-character-conditional",
+      "cangjie-m007-three-excess-bounds",
+      "cangjie-m007-three-line-note",
+      "cangjie-m007-three-question-reading",
+      "cangjie-m007-three-tier-allocation",
+      "cangjie-m007-three-uses-positioning"
+    ]
   }
 }
