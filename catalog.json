@@ -200,5 +200,29 @@
       "cangjie-m008-use-it-or-lose-it",
       "cangjie-m008-voice-civil-discourse"
     ]
+  },
+  "m009": {
+    "book": "演讲的力量·克里斯·安德森",
+    "skills": [
+      "cangjie-m009-beyond-word-show",
+      "cangjie-m009-connection-disarm-first",
+      "cangjie-m009-explain-vs-persuade",
+      "cangjie-m009-five-part-structure",
+      "cangjie-m009-five-tools-by-gift-nature",
+      "cangjie-m009-four-traps-posture",
+      "cangjie-m009-gift-not-performance",
+      "cangjie-m009-knowledge-curse-unpack",
+      "cangjie-m009-meaning-layer-audit",
+      "cangjie-m009-nervousness-as-tool",
+      "cangjie-m009-occasion-transfer-table",
+      "cangjie-m009-opening-ending-anchor",
+      "cangjie-m009-rehearsal-as-risk-audit",
+      "cangjie-m009-script-memorize-or-not",
+      "cangjie-m009-single-throughline",
+      "cangjie-m009-slide-not-teleprompter",
+      "cangjie-m009-story-has-plot",
+      "cangjie-m009-voice-and-presence",
+      "cangjie-m009-vulnerability-not-pity"
+    ]
   }
 }

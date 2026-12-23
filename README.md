@@ -3,10 +3,10 @@
 从「名著简牍」思维方法与表达沟通批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **8 本 / 162 个 Skill**；剩余 15 本未蒸馏，清单见文末。
+- 本次已完成 **9 本 / 181 个 Skill**；剩余 14 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\思维方法与表达沟通\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：8 本（编号 m001–m008）
-- 已完成 Skill：162 个（每本 7 个为下限，实际多为 18–29 个）
+- 已完成书籍：9 本（编号 m001–m009）
+- 已完成 Skill：181 个（每本 7 个为下限，实际多为 18–29 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -22,12 +22,12 @@
 | m006 | 渡边康弘《如何成为一个会读书的人》 | m006-book-type-two-lane, m006-comfort-zone-step-out, m006-finger-guide-and-diagonal, m006-five-abilities-diagnosis, m006-for-me-reading-switch, m006-intermediate-book-for-output, m006-logic-skeleton-markers, m006-number-rhetoric-audit, m006-output-loop-feedback, m006-prep-three-minute-talk, m006-quote-verification-translation, m006-random-method-rotation, m006-read-from-middle, m006-recall-after-close, m006-science-appeal-check, m006-selective-reading-by-question, m006-self-trial-one-chapter, m006-shelf-guilt-boundary, m006-survivor-bias-author-story, m006-ten-questions-before-reading, m006-three-minute-morning-read |
 | m007 | 弗朗西斯·培根《论读书》 | m007-aphorism-rhetoric-audit, m007-four-cautions-translate, m007-maxim-to-rule-translation, m007-nine-skim-one-chew, m007-no-purpose-fallback, m007-pedantry-vs-rigor, m007-quote-with-context, m007-read-talk-write-triangle, m007-subject-character-conditional, m007-three-excess-bounds, m007-three-line-note, m007-three-question-reading, m007-three-tier-allocation, m007-three-uses-positioning |
 | m008 | 洪兰《讲理就好》 | m008-alternative-explanation-forcing, m008-audit-the-book-itself, m008-common-sense-calibration, m008-conclusion-grading-action, m008-emotion-scan-first, m008-family-reason-culture, m008-heart-before-institution, m008-mechanism-question, m008-media-autopsy-title, m008-nine-step-loop, m008-pedagogy-no-rush, m008-rational-packaging-recognition, m008-review-rumor-atlas, m008-science-spirit-three-habits, m008-source-position-audit, m008-three-question-check, m008-use-it-or-lose-it, m008-voice-civil-discourse |
+| m009 | 演讲的力量·克里斯·安德森 | m009-beyond-word-show, m009-connection-disarm-first, m009-explain-vs-persuade, m009-five-part-structure, m009-five-tools-by-gift-nature, m009-four-traps-posture, m009-gift-not-performance, m009-knowledge-curse-unpack, m009-meaning-layer-audit, m009-nervousness-as-tool, m009-occasion-transfer-table, m009-opening-ending-anchor, m009-rehearsal-as-risk-audit, m009-script-memorize-or-not, m009-single-throughline, m009-slide-not-teleprompter, m009-story-has-plot, m009-voice-and-presence, m009-vulnerability-not-pity |
 
-## 待续书目（15 本，尚未蒸馏）
+## 待续书目（14 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m009 | 克里斯·安德森《演讲的力量》LY.md |
 | m010 | 理查德·保罗、琳达·埃尔德《思辨与立场》.md |
 | m011 | 马库斯·法比乌斯·昆体良《雄辩术原理》@.md |
 | m012 | 马歇尔·卢森堡《非暴力沟通》Y.md |
