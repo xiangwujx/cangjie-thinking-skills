@@ -3,10 +3,10 @@
 从「名著简牍」思维方法与表达沟通批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **20 本 / 376 个 Skill**；剩余 3 本未蒸馏，清单见文末。
+- 本次已完成 **21 本 / 394 个 Skill**；剩余 2 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\思维方法与表达沟通\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：20 本（编号 m001–m020）
-- 已完成 Skill：376 个（每本 7 个为下限，实际多为 18–29 个）
+- 已完成书籍：21 本（编号 m001–m021）
+- 已完成 Skill：394 个（每本 7 个为下限，实际多为 18–29 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -34,11 +34,11 @@
 | m018 | 怎样利用图书馆做研究·托马斯·曼 | m018-ask-a-person-first, m018-citation-genealogy-forward-backward, m018-citation-power-blindspot, m018-classification-shelf-neighborhood, m018-controlled-vocabulary-thesaurus, m018-exhaustiveness-ethics, m018-five-step-research-loop, m018-keyword-myopia-limits, m018-llm-prompt-myopia, m018-method-stacking-audit, m018-personal-library-maintenance, m018-related-records-cocitation, m018-thirty-minute-field-entry |
 | m019 | 写作法宝·威廉·津瑟 | m019-clutter-weed-war, m019-concrete-reader-at-desk, m019-cut-half-rule, m019-ego-hard-soft, m019-ending-plan-early, m019-fear-to-craft-habit, m019-memoir-window-not-summary, m019-method-over-inspiration, m019-opening-blacklist, m019-read-aloud-test, m019-science-as-conversation, m019-unity-person-tense-mood, m019-usage-moves-with-time, m019-vague-word-hygiene, m019-verb-over-adjective, m019-voice-write-like-a-human, m019-window-ethics-frey-test, m019-writing-as-transaction |
 | m020 | 论证的艺术·威廉姆斯&科洛姆 | m020-causal-alternative-audit, m020-checklist-floor-not-ceiling, m020-common-ground-baseline, m020-contestable-claim, m020-diagnose-order-five-steps, m020-evidence-four-criteria, m020-evidence-report-not-evidence, m020-known-new-info-flow, m020-meaning-argument-define-first, m020-practice-vs-concept-problem, m020-pseudo-argument-detect, m020-qualifier-not-vagueness, m020-reason-not-evidence, m020-reverse-five-questions, m020-six-part-argument-model, m020-storyboard-long-text, m020-strongest-opponent-rehearsal, m020-subject-assigns-responsibility, m020-three-inference-fit, m020-three-reader-doubts, m020-topic-to-problem, m020-warrant-hidden-wall |
+| m021 | 超越感觉·鲁吉罗 | m021-assumption-exposure, m021-belief-audit-table, m021-conclusion-confidence-tag, m021-decision-five-step-loop, m021-egocentrism-sociocentrism-pair, m021-evidence-hierarchy, m021-fallacy-defensive-constructive, m021-feeling-not-fact, m021-media-who-why-omitted, m021-moral-three-dimensions, m021-motivated-reasoning-blindspot, m021-nine-obstacles-matrix, m021-perspective-charitable-switch, m021-premise-conclusion-anatomy, m021-problem-statement-neutral, m021-three-question-types, m021-truth-knowledge-belief-split, m021-unexamined-belief-cage |
 
-## 待续书目（3 本，尚未蒸馏）
+## 待续书目（2 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m021 | 文森特·鲁吉罗《超越感觉》.md |
 | m022 | 亚里士多德《修辞学》.md |
 | m023 | 朱迪思·汉弗莱《即兴演讲》.md |

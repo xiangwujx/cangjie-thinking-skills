@@ -474,5 +474,28 @@
       "cangjie-m020-topic-to-problem",
       "cangjie-m020-warrant-hidden-wall"
     ]
+  },
+  "m021": {
+    "book": "超越感觉·鲁吉罗",
+    "skills": [
+      "cangjie-m021-assumption-exposure",
+      "cangjie-m021-belief-audit-table",
+      "cangjie-m021-conclusion-confidence-tag",
+      "cangjie-m021-decision-five-step-loop",
+      "cangjie-m021-egocentrism-sociocentrism-pair",
+      "cangjie-m021-evidence-hierarchy",
+      "cangjie-m021-fallacy-defensive-constructive",
+      "cangjie-m021-feeling-not-fact",
+      "cangjie-m021-media-who-why-omitted",
+      "cangjie-m021-moral-three-dimensions",
+      "cangjie-m021-motivated-reasoning-blindspot",
+      "cangjie-m021-nine-obstacles-matrix",
+      "cangjie-m021-perspective-charitable-switch",
+      "cangjie-m021-premise-conclusion-anatomy",
+      "cangjie-m021-problem-statement-neutral",
+      "cangjie-m021-three-question-types",
+      "cangjie-m021-truth-knowledge-belief-split",
+      "cangjie-m021-unexamined-belief-cage"
+    ]
   }
 }
