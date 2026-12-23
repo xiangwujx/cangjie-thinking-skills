@@ -447,5 +447,32 @@
       "cangjie-m019-window-ethics-frey-test",
       "cangjie-m019-writing-as-transaction"
     ]
+  },
+  "m020": {
+    "book": "论证的艺术·威廉姆斯&科洛姆",
+    "skills": [
+      "cangjie-m020-causal-alternative-audit",
+      "cangjie-m020-checklist-floor-not-ceiling",
+      "cangjie-m020-common-ground-baseline",
+      "cangjie-m020-contestable-claim",
+      "cangjie-m020-diagnose-order-five-steps",
+      "cangjie-m020-evidence-four-criteria",
+      "cangjie-m020-evidence-report-not-evidence",
+      "cangjie-m020-known-new-info-flow",
+      "cangjie-m020-meaning-argument-define-first",
+      "cangjie-m020-practice-vs-concept-problem",
+      "cangjie-m020-pseudo-argument-detect",
+      "cangjie-m020-qualifier-not-vagueness",
+      "cangjie-m020-reason-not-evidence",
+      "cangjie-m020-reverse-five-questions",
+      "cangjie-m020-six-part-argument-model",
+      "cangjie-m020-storyboard-long-text",
+      "cangjie-m020-strongest-opponent-rehearsal",
+      "cangjie-m020-subject-assigns-responsibility",
+      "cangjie-m020-three-inference-fit",
+      "cangjie-m020-three-reader-doubts",
+      "cangjie-m020-topic-to-problem",
+      "cangjie-m020-warrant-hidden-wall"
+    ]
   }
 }
