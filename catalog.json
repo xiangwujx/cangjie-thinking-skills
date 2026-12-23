@@ -267,5 +267,28 @@
       "cangjie-m011-style-four-virtues",
       "cangjie-m011-vir-bonus-first"
     ]
+  },
+  "m012": {
+    "book": "非暴力沟通·马歇尔·卢森堡",
+    "skills": [
+      "cangjie-m012-anger-pause-then-need",
+      "cangjie-m012-appreciation-celebrate-not-manipulate",
+      "cangjie-m012-empathy-before-advice",
+      "cangjie-m012-four-misreadings",
+      "cangjie-m012-need-not-strategy",
+      "cangjie-m012-need-strategy-tree",
+      "cangjie-m012-nvc-five-step-process",
+      "cangjie-m012-nvc-not-for-victims",
+      "cangjie-m012-observation-vs-evaluation",
+      "cangjie-m012-protection-vs-punishment",
+      "cangjie-m012-pseudo-feeling-split",
+      "cangjie-m012-request-not-demand",
+      "cangjie-m012-roleplay-three-rounds",
+      "cangjie-m012-scenario-triage-safety-power",
+      "cangjie-m012-self-empathy-then-repair",
+      "cangjie-m012-six-column-conflict-split",
+      "cangjie-m012-stimulus-not-cause",
+      "cangjie-m012-talk-cannot-replace-institution"
+    ]
   }
 }
