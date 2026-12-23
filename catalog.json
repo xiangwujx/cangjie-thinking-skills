@@ -424,5 +424,28 @@
       "cangjie-m018-related-records-cocitation",
       "cangjie-m018-thirty-minute-field-entry"
     ]
+  },
+  "m019": {
+    "book": "写作法宝·威廉·津瑟",
+    "skills": [
+      "cangjie-m019-clutter-weed-war",
+      "cangjie-m019-concrete-reader-at-desk",
+      "cangjie-m019-cut-half-rule",
+      "cangjie-m019-ego-hard-soft",
+      "cangjie-m019-ending-plan-early",
+      "cangjie-m019-fear-to-craft-habit",
+      "cangjie-m019-memoir-window-not-summary",
+      "cangjie-m019-method-over-inspiration",
+      "cangjie-m019-opening-blacklist",
+      "cangjie-m019-read-aloud-test",
+      "cangjie-m019-science-as-conversation",
+      "cangjie-m019-unity-person-tense-mood",
+      "cangjie-m019-usage-moves-with-time",
+      "cangjie-m019-vague-word-hygiene",
+      "cangjie-m019-verb-over-adjective",
+      "cangjie-m019-voice-write-like-a-human",
+      "cangjie-m019-window-ethics-frey-test",
+      "cangjie-m019-writing-as-transaction"
+    ]
   }
 }
