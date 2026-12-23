@@ -312,5 +312,28 @@
       "cangjie-m013-syntopical-five-steps",
       "cangjie-m013-understand-before-dissent"
     ]
+  },
+  "m014": {
+    "book": "逻辑学导论·柯匹、科恩",
+    "skills": [
+      "cangjie-m014-argument-vs-explanation",
+      "cangjie-m014-audit-five-steps",
+      "cangjie-m014-counterexample-method",
+      "cangjie-m014-criticism-three-steps",
+      "cangjie-m014-deduction-induction-two-standards",
+      "cangjie-m014-definition-five-rules",
+      "cangjie-m014-explanation-masquerade-argument",
+      "cangjie-m014-fallacy-label-not-refutation",
+      "cangjie-m014-fallacy-three-classes",
+      "cangjie-m014-hidden-premise-restore",
+      "cangjie-m014-induction-strength-checklist",
+      "cangjie-m014-language-emotion-contamination",
+      "cangjie-m014-mill-five-methods",
+      "cangjie-m014-narrow-argument-model",
+      "cangjie-m014-soundness-ideal-standard",
+      "cangjie-m014-truth-table-exhaustive",
+      "cangjie-m014-validity-vs-truth",
+      "cangjie-m014-venn-diagram-distribution"
+    ]
   }
 }
