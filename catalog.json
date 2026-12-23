@@ -25,5 +25,30 @@
       "cangjie-m001-transaction-loop-close",
       "cangjie-m001-version-anchor-discipline"
     ]
+  },
+  "m002": {
+    "book": "《故事思维》 安妮特·西蒙斯",
+    "skills": [
+      "cangjie-m002-anecdotal-evidence-limit",
+      "cangjie-m002-fast-slow-system1-risk",
+      "cangjie-m002-listen-before-telling",
+      "cangjie-m002-manipulation-firewall",
+      "cangjie-m002-name-the-objection",
+      "cangjie-m002-obstacle-diagnosis-six",
+      "cangjie-m002-quote-discipline-one-verbatim",
+      "cangjie-m002-reimagined-not-fabricated",
+      "cangjie-m002-sensory-detail-engine",
+      "cangjie-m002-short-video-hook-migration",
+      "cangjie-m002-silence-as-grammar",
+      "cangjie-m002-six-story-archive",
+      "cangjie-m002-story-addiction-check",
+      "cangjie-m002-story-argument-synergy",
+      "cangjie-m002-story-as-gift-ethics",
+      "cangjie-m002-teaching-story-not-lecture",
+      "cangjie-m002-values-in-action-demo",
+      "cangjie-m002-vision-concretize",
+      "cangjie-m002-who-i-am-trust",
+      "cangjie-m002-why-i-am-here-motive"
+    ]
   }
 }

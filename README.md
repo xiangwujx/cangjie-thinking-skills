@@ -3,10 +3,10 @@
 从「名著简牍」思维方法与表达沟通批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **1 本 / 22 个 Skill**；剩余 22 本未蒸馏，清单见文末。
+- 本次已完成 **2 本 / 42 个 Skill**；剩余 21 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\思维方法与表达沟通\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：1 本（编号 m001–m001）
-- 已完成 Skill：22 个（每本 7 个为下限，实际多为 18–29 个）
+- 已完成书籍：2 本（编号 m001–m002）
+- 已完成 Skill：42 个（每本 7 个为下限，实际多为 18–29 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -15,12 +15,12 @@
 | 编号 | 书名 · 作者 | skills |
 |---|---|---|
 | m001 | 《沟通的艺术》 阿德勒、普罗科特 | m001-capability-effectiveness-appropriateness, m001-channel-choice-by-ambiguity, m001-climate-support-vs-defensive, m001-complaint-to-observable-request, m001-culture-not-checklist, m001-disclosure-reciprocity-risk, m001-emotion-naming-pause-return, m001-five-step-diagnosis-loop, m001-i-statement-not-camouflage, m001-listening-response-match, m001-need-action-three-sentences, m001-nonverbal-not-mindreading, m001-perception-check-three-beat, m001-position-to-interest, m001-premise-audit-five, m001-quotes-from-absence, m001-self-concept-skill-reframe, m001-sq3r-communication-cycle, m001-stop-talking-conditions, m001-structure-over-skill, m001-transaction-loop-close, m001-version-anchor-discipline |
+| m002 | 《故事思维》 安妮特·西蒙斯 | m002-anecdotal-evidence-limit, m002-fast-slow-system1-risk, m002-listen-before-telling, m002-manipulation-firewall, m002-name-the-objection, m002-obstacle-diagnosis-six, m002-quote-discipline-one-verbatim, m002-reimagined-not-fabricated, m002-sensory-detail-engine, m002-short-video-hook-migration, m002-silence-as-grammar, m002-six-story-archive, m002-story-addiction-check, m002-story-argument-synergy, m002-story-as-gift-ethics, m002-teaching-story-not-lecture, m002-values-in-action-demo, m002-vision-concretize, m002-who-i-am-trust, m002-why-i-am-here-motive |
 
-## 待续书目（22 本，尚未蒸馏）
+## 待续书目（21 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m002 | 安妮特·西蒙斯《故事思维》.md |
 | m003 | 彼得·霍林斯《思维模型：建立高品质思维的30种模型》.md |
 | m004 | 布朗、基利《学会提问》@.md |
 | m005 | 查尔斯·塔珀《批判性思维》.md |
