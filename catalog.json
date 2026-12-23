@@ -357,5 +357,32 @@
       "cangjie-m015-toulmin-three-misreadings",
       "cangjie-m015-warrant-vs-data"
     ]
+  },
+  "m016": {
+    "book": "演讲的艺术·卢卡斯",
+    "skills": [
+      "cangjie-m016-anxiety-as-fuel",
+      "cangjie-m016-audience-four-questions",
+      "cangjie-m016-audience-interview-not-stereotype",
+      "cangjie-m016-class-as-world-boundary",
+      "cangjie-m016-closing-two-goals",
+      "cangjie-m016-common-ground-bridge",
+      "cangjie-m016-curse-of-knowledge",
+      "cangjie-m016-ethics-check-on-tools",
+      "cangjie-m016-evidence-three-tiers",
+      "cangjie-m016-fake-consensus-warning",
+      "cangjie-m016-four-types-change-ruler",
+      "cangjie-m016-half-extemporaneous",
+      "cangjie-m016-informative-five-rules",
+      "cangjie-m016-language-four-fits",
+      "cangjie-m016-one-sentence-thesis",
+      "cangjie-m016-opening-four-goals",
+      "cangjie-m016-outer-voice-rehearsal",
+      "cangjie-m016-outline-two-forms",
+      "cangjie-m016-plagiarism-three-types",
+      "cangjie-m016-seven-elements-diagnosis",
+      "cangjie-m016-three-point-body-map",
+      "cangjie-m016-visual-aid-relationship"
+    ]
   }
 }
