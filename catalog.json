@@ -406,5 +406,23 @@
       "cangjie-m017-workshop-participatory-layering",
       "cangjie-m017-worldview-sets-reasonable"
     ]
+  },
+  "m018": {
+    "book": "怎样利用图书馆做研究·托马斯·曼",
+    "skills": [
+      "cangjie-m018-ask-a-person-first",
+      "cangjie-m018-citation-genealogy-forward-backward",
+      "cangjie-m018-citation-power-blindspot",
+      "cangjie-m018-classification-shelf-neighborhood",
+      "cangjie-m018-controlled-vocabulary-thesaurus",
+      "cangjie-m018-exhaustiveness-ethics",
+      "cangjie-m018-five-step-research-loop",
+      "cangjie-m018-keyword-myopia-limits",
+      "cangjie-m018-llm-prompt-myopia",
+      "cangjie-m018-method-stacking-audit",
+      "cangjie-m018-personal-library-maintenance",
+      "cangjie-m018-related-records-cocitation",
+      "cangjie-m018-thirty-minute-field-entry"
+    ]
   }
 }
