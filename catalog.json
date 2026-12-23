@@ -247,5 +247,25 @@
       "cangjie-m010-tri-function-mind",
       "cangjie-m010-weekly-one-judgment-practice"
     ]
+  },
+  "m011": {
+    "book": "雄辩术原理·昆体良",
+    "skills": [
+      "cangjie-m011-canon-list-read-classics",
+      "cangjie-m011-cradle-language-environment",
+      "cangjie-m011-declamatio-mock-practice",
+      "cangjie-m011-delivery-voice-gesture",
+      "cangjie-m011-exclusion-blindspot",
+      "cangjie-m011-five-canons-decompose",
+      "cangjie-m011-game-as-learning",
+      "cangjie-m011-imitation-cycle",
+      "cangjie-m011-memory-palace-survivor",
+      "cangjie-m011-no-flogging",
+      "cangjie-m011-orator-training-five-steps",
+      "cangjie-m011-oratory-audit-for-training",
+      "cangjie-m011-out-of-model-ceiling",
+      "cangjie-m011-style-four-virtues",
+      "cangjie-m011-vir-bonus-first"
+    ]
   }
 }
