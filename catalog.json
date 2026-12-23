@@ -177,5 +177,28 @@
       "cangjie-m007-three-tier-allocation",
       "cangjie-m007-three-uses-positioning"
     ]
+  },
+  "m008": {
+    "book": "洪兰《讲理就好》",
+    "skills": [
+      "cangjie-m008-alternative-explanation-forcing",
+      "cangjie-m008-audit-the-book-itself",
+      "cangjie-m008-common-sense-calibration",
+      "cangjie-m008-conclusion-grading-action",
+      "cangjie-m008-emotion-scan-first",
+      "cangjie-m008-family-reason-culture",
+      "cangjie-m008-heart-before-institution",
+      "cangjie-m008-mechanism-question",
+      "cangjie-m008-media-autopsy-title",
+      "cangjie-m008-nine-step-loop",
+      "cangjie-m008-pedagogy-no-rush",
+      "cangjie-m008-rational-packaging-recognition",
+      "cangjie-m008-review-rumor-atlas",
+      "cangjie-m008-science-spirit-three-habits",
+      "cangjie-m008-source-position-audit",
+      "cangjie-m008-three-question-check",
+      "cangjie-m008-use-it-or-lose-it",
+      "cangjie-m008-voice-civil-discourse"
+    ]
   }
 }
