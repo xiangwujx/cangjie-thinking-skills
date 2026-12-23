@@ -520,5 +520,29 @@
       "cangjie-m022-topics-checklist-no-omission",
       "cangjie-m022-weakest-link-no-verdict"
     ]
+  },
+  "m023": {
+    "book": "朱迪思·汉弗莱《即兴演讲》",
+    "skills": [
+      "cangjie-m023-call-to-action-specific",
+      "cangjie-m023-focus-no-drift",
+      "cangjie-m023-four-part-script",
+      "cangjie-m023-grabber-not-second-opening",
+      "cangjie-m023-leader-intent-not-dominance",
+      "cangjie-m023-listen-keyword-first",
+      "cangjie-m023-occasion-variants-six",
+      "cangjie-m023-one-message-only",
+      "cangjie-m023-own-words-authenticity",
+      "cangjie-m023-prepared-impromptu",
+      "cangjie-m023-presupposed-voice-bias",
+      "cangjie-m023-ratio-one-two-four-one",
+      "cangjie-m023-rehearsal-video-review",
+      "cangjie-m023-respect-without-flattery",
+      "cangjie-m023-reverse-design-from-ask",
+      "cangjie-m023-script-authenticity-tension",
+      "cangjie-m023-short-sentences-pause",
+      "cangjie-m023-three-points-support-test",
+      "cangjie-m023-three-sentence-qa"
+    ]
   }
 }
