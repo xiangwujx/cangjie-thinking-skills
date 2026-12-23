@@ -50,5 +50,35 @@
       "cangjie-m002-who-i-am-trust",
       "cangjie-m002-why-i-am-here-motive"
     ]
+  },
+  "m003": {
+    "book": "《思维模型：建立高品质思维的30种模型》 彼得·霍林斯",
+    "skills": [
+      "cangjie-m003-bayes-prior-update",
+      "cangjie-m003-blackswan-redundancy",
+      "cangjie-m003-competence-circle-honesty",
+      "cangjie-m003-correlation-third-variable",
+      "cangjie-m003-darwin-disconfirm-hunt",
+      "cangjie-m003-decision-journal-calibration",
+      "cangjie-m003-domino-second-order",
+      "cangjie-m003-eisenhower-important-first",
+      "cangjie-m003-expert-trap-beginner-eye",
+      "cangjie-m003-first-principles-rebuild",
+      "cangjie-m003-forty-seventy-act",
+      "cangjie-m003-invert-obstacle-list",
+      "cangjie-m003-mean-reversion-humility",
+      "cangjie-m003-model-conflict-arbitration",
+      "cangjie-m003-model-library-four-fields",
+      "cangjie-m003-occam-hanlon-default",
+      "cangjie-m003-pareto-sturgeon-filter",
+      "cangjie-m003-parkinson-timebox",
+      "cangjie-m003-premortem-flaw-hunt",
+      "cangjie-m003-regret-80-lens",
+      "cangjie-m003-reversibility-gate",
+      "cangjie-m003-satisficing-threshold",
+      "cangjie-m003-scamper-seven",
+      "cangjie-m003-seven-question-card",
+      "cangjie-m003-system2-brake"
+    ]
   }
 }
