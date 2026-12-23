@@ -132,5 +132,31 @@
       "cangjie-m005-three-step-argument-map",
       "cangjie-m005-toulmin-six-elements"
     ]
+  },
+  "m006": {
+    "book": "渡边康弘《如何成为一个会读书的人》",
+    "skills": [
+      "cangjie-m006-book-type-two-lane",
+      "cangjie-m006-comfort-zone-step-out",
+      "cangjie-m006-finger-guide-and-diagonal",
+      "cangjie-m006-five-abilities-diagnosis",
+      "cangjie-m006-for-me-reading-switch",
+      "cangjie-m006-intermediate-book-for-output",
+      "cangjie-m006-logic-skeleton-markers",
+      "cangjie-m006-number-rhetoric-audit",
+      "cangjie-m006-output-loop-feedback",
+      "cangjie-m006-prep-three-minute-talk",
+      "cangjie-m006-quote-verification-translation",
+      "cangjie-m006-random-method-rotation",
+      "cangjie-m006-read-from-middle",
+      "cangjie-m006-recall-after-close",
+      "cangjie-m006-science-appeal-check",
+      "cangjie-m006-selective-reading-by-question",
+      "cangjie-m006-self-trial-one-chapter",
+      "cangjie-m006-shelf-guilt-boundary",
+      "cangjie-m006-survivor-bias-author-story",
+      "cangjie-m006-ten-questions-before-reading",
+      "cangjie-m006-three-minute-morning-read"
+    ]
   }
 }

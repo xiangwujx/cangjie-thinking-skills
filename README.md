@@ -3,10 +3,10 @@
 从「名著简牍」思维方法与表达沟通批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **5 本 / 109 个 Skill**；剩余 18 本未蒸馏，清单见文末。
+- 本次已完成 **6 本 / 130 个 Skill**；剩余 17 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\思维方法与表达沟通\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：5 本（编号 m001–m005）
-- 已完成 Skill：109 个（每本 7 个为下限，实际多为 18–29 个）
+- 已完成书籍：6 本（编号 m001–m006）
+- 已完成 Skill：130 个（每本 7 个为下限，实际多为 18–29 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -19,12 +19,12 @@
 | m003 | 《思维模型：建立高品质思维的30种模型》 彼得·霍林斯 | m003-bayes-prior-update, m003-blackswan-redundancy, m003-competence-circle-honesty, m003-correlation-third-variable, m003-darwin-disconfirm-hunt, m003-decision-journal-calibration, m003-domino-second-order, m003-eisenhower-important-first, m003-expert-trap-beginner-eye, m003-first-principles-rebuild, m003-forty-seventy-act, m003-invert-obstacle-list, m003-mean-reversion-humility, m003-model-conflict-arbitration, m003-model-library-four-fields, m003-occam-hanlon-default, m003-pareto-sturgeon-filter, m003-parkinson-timebox, m003-premortem-flaw-hunt, m003-regret-80-lens, m003-reversibility-gate, m003-satisficing-threshold, m003-scamper-seven, m003-seven-question-card, m003-system2-brake |
 | m004 | 《学会提问》 布朗、基利 | m004-ambiguity-scan, m004-analysis-paralysis-guard, m004-charity-strongest-version, m004-descriptive-assumption-test, m004-domain-transfer-limit, m004-dual-track-understand-first, m004-evidence-seven-tier, m004-fallacy-alarm, m004-funnel-three-sieve, m004-gold-panning-stance, m004-issue-conclusion-locate, m004-metacognitive-bug-db, m004-missing-information-mirror, m004-power-asymmetry-critique, m004-qualified-conclusion, m004-reason-assertion-split, m004-rival-cause-matrix, m004-slow-thinking-cooldown, m004-statistics-audit, m004-strawman-selfcheck, m004-ten-step-pipeline, m004-value-assumption-expose |
 | m005 | 《批判性思维》 查尔斯·塔珀 | m005-authority-legit-check, m005-burden-of-proof-placement, m005-clarity-four-requirements, m005-credibility-two-ends, m005-debias-by-process, m005-deductive-inductive-two-rulers, m005-ecosystem-literacy-upgrade, m005-emotion-context-downgrade, m005-fallacy-four-families, m005-five-question-checklist, m005-framing-effect-check, m005-inference-to-best-explanation, m005-metacognition-confidence-grade, m005-position-values-guard, m005-premise-contamination-first, m005-real-argument-drill, m005-rebuild-before-critique, m005-self-suspicion-first, m005-three-step-argument-map, m005-toulmin-six-elements |
+| m006 | 渡边康弘《如何成为一个会读书的人》 | m006-book-type-two-lane, m006-comfort-zone-step-out, m006-finger-guide-and-diagonal, m006-five-abilities-diagnosis, m006-for-me-reading-switch, m006-intermediate-book-for-output, m006-logic-skeleton-markers, m006-number-rhetoric-audit, m006-output-loop-feedback, m006-prep-three-minute-talk, m006-quote-verification-translation, m006-random-method-rotation, m006-read-from-middle, m006-recall-after-close, m006-science-appeal-check, m006-selective-reading-by-question, m006-self-trial-one-chapter, m006-shelf-guilt-boundary, m006-survivor-bias-author-story, m006-ten-questions-before-reading, m006-three-minute-morning-read |
 
-## 待续书目（18 本，尚未蒸馏）
+## 待续书目（17 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m006 | 渡边康弘《如何成为一个会读书的人》LY.md |
 | m007 | 弗朗西斯·培根《论读书》SY.md |
 | m008 | 洪兰《讲理就好》.md |
 | m009 | 克里斯·安德森《演讲的力量》LY.md |
