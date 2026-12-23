@@ -80,5 +80,32 @@
       "cangjie-m003-seven-question-card",
       "cangjie-m003-system2-brake"
     ]
+  },
+  "m004": {
+    "book": "《学会提问》 布朗、基利",
+    "skills": [
+      "cangjie-m004-ambiguity-scan",
+      "cangjie-m004-analysis-paralysis-guard",
+      "cangjie-m004-charity-strongest-version",
+      "cangjie-m004-descriptive-assumption-test",
+      "cangjie-m004-domain-transfer-limit",
+      "cangjie-m004-dual-track-understand-first",
+      "cangjie-m004-evidence-seven-tier",
+      "cangjie-m004-fallacy-alarm",
+      "cangjie-m004-funnel-three-sieve",
+      "cangjie-m004-gold-panning-stance",
+      "cangjie-m004-issue-conclusion-locate",
+      "cangjie-m004-metacognitive-bug-db",
+      "cangjie-m004-missing-information-mirror",
+      "cangjie-m004-power-asymmetry-critique",
+      "cangjie-m004-qualified-conclusion",
+      "cangjie-m004-reason-assertion-split",
+      "cangjie-m004-rival-cause-matrix",
+      "cangjie-m004-slow-thinking-cooldown",
+      "cangjie-m004-statistics-audit",
+      "cangjie-m004-strawman-selfcheck",
+      "cangjie-m004-ten-step-pipeline",
+      "cangjie-m004-value-assumption-expose"
+    ]
   }
 }
