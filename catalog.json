@@ -335,5 +335,27 @@
       "cangjie-m014-validity-vs-truth",
       "cangjie-m014-venn-diagram-distribution"
     ]
+  },
+  "m015": {
+    "book": "论证的使用·斯蒂芬·图尔敏",
+    "skills": [
+      "cangjie-m015-analytic-vs-substantial",
+      "cangjie-m015-argument-as-jurisprudence",
+      "cangjie-m015-backing-for-warrant",
+      "cangjie-m015-field-dependent-standards",
+      "cangjie-m015-field-to-community",
+      "cangjie-m015-layout-not-scorecard",
+      "cangjie-m015-layout-vs-audience-route",
+      "cangjie-m015-locate-disagreement-cell",
+      "cangjie-m015-modal-word-field-relativity",
+      "cangjie-m015-opponent-claim-cell",
+      "cangjie-m015-qualifier-strength-mark",
+      "cangjie-m015-rebuttal-exception",
+      "cangjie-m015-six-cell-fill-order",
+      "cangjie-m015-six-part-layout",
+      "cangjie-m015-three-dispute-types",
+      "cangjie-m015-toulmin-three-misreadings",
+      "cangjie-m015-warrant-vs-data"
+    ]
   }
 }
