@@ -3,10 +3,10 @@
 从「名著简牍」思维方法与表达沟通批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **12 本 / 232 个 Skill**；剩余 11 本未蒸馏，清单见文末。
+- 本次已完成 **13 本 / 249 个 Skill**；剩余 10 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\思维方法与表达沟通\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：12 本（编号 m001–m012）
-- 已完成 Skill：232 个（每本 7 个为下限，实际多为 18–29 个）
+- 已完成书籍：13 本（编号 m001–m013）
+- 已完成 Skill：249 个（每本 7 个为下限，实际多为 18–29 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -26,12 +26,12 @@
 | m010 | 思辨与立场·理查德·保罗、琳达·埃尔德 | m010-assumption-column-not-empty, m010-checklist-not-conclusion, m010-egocentric-diagnosis, m010-eight-elements-decompose, m010-emotion-as-signal, m010-fairness-cannot-be-weaponized, m010-five-step-thinking-protocol, m010-hidden-premise-three-checks, m010-misdiagnosis-boundary, m010-nine-standards-audit, m010-purpose-question-swap-check, m010-seven-traits-checklist, m010-stage-model-as-ladder, m010-standard-as-question-not-scale, m010-strong-vs-weak-critical, m010-transfer-boundary, m010-tri-function-mind, m010-weekly-one-judgment-practice |
 | m011 | 雄辩术原理·昆体良 | m011-canon-list-read-classics, m011-cradle-language-environment, m011-declamatio-mock-practice, m011-delivery-voice-gesture, m011-exclusion-blindspot, m011-five-canons-decompose, m011-game-as-learning, m011-imitation-cycle, m011-memory-palace-survivor, m011-no-flogging, m011-orator-training-five-steps, m011-oratory-audit-for-training, m011-out-of-model-ceiling, m011-style-four-virtues, m011-vir-bonus-first |
 | m012 | 非暴力沟通·马歇尔·卢森堡 | m012-anger-pause-then-need, m012-appreciation-celebrate-not-manipulate, m012-empathy-before-advice, m012-four-misreadings, m012-need-not-strategy, m012-need-strategy-tree, m012-nvc-five-step-process, m012-nvc-not-for-victims, m012-observation-vs-evaluation, m012-protection-vs-punishment, m012-pseudo-feeling-split, m012-request-not-demand, m012-roleplay-three-rounds, m012-scenario-triage-safety-power, m012-self-empathy-then-repair, m012-six-column-conflict-split, m012-stimulus-not-cause, m012-talk-cannot-replace-institution |
+| m013 | 如何阅读一本书·艾德勒、范多伦 | m013-analytical-three-stages, m013-auxiliary-read-not-substitute, m013-classify-to-ruler, m013-common-word-meaning, m013-criticism-four-standards, m013-fiction-consistency-test, m013-four-levels-ladder, m013-four-questions-through, m013-inspection-15min-triage, m013-practical-book-test, m013-proposition-chain-rebuild, m013-reading-purpose-split, m013-seven-step-compact, m013-skeleton-xray, m013-solved-unsolved-split, m013-syntopical-five-steps, m013-understand-before-dissent |
 
-## 待续书目（11 本，尚未蒸馏）
+## 待续书目（10 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m013 | 莫提默·艾德勒《如何阅读一本书》.md |
 | m014 | 欧文·M·柯匹《逻辑学导论》.md |
 | m015 | 斯蒂芬·图尔敏《论证的使用》.md |
 | m016 | 斯蒂文·E·卢卡斯《演讲的艺术》LY.md |

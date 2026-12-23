@@ -5,7 +5,7 @@ description: |
 source_book: 《雄辩术原理》 昆体良
 source_chapter: 卷三至七（立意与布局）、卷八至九（文体）、卷十（记忆）、卷十一（表达）
 tags: [rhetoric, composition, structure]
-related_skills: [cangjie-m011-style-four-virtues, cangjie-m011-memory-palace, cangjie-m011-vir-bonus-first]
+related_skills: [cangjie-m011-style-four-virtues, cangjie-m011-memory-palace-survivor, cangjie-m011-vir-bonus-first]
 ---
 
 # 五艺拆解：先立意，后文体
@@ -65,7 +65,7 @@ related_skills: [cangjie-m011-style-four-virtues, cangjie-m011-memory-palace, ca
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m011-style-four-virtues` 的区别：那是第三艺的细化（语言检验），本 skill 是全五艺。
-- 与 `cangjie-m011-memory-palace` 的区别：那是第四艺的操作法。
+- 与 `cangjie-m011-memory-palace-survivor` 的区别：那是第四艺的操作法。
 - 与 `cangjie-m011-vir-bonus-first` 的区别：那张是五艺之前的前提。
 
 ---
@@ -118,7 +118,7 @@ related_skills: [cangjie-m011-style-four-virtues, cangjie-m011-memory-palace, ca
 ## 相关 skills
 
 - composes-with: `cangjie-m011-style-four-virtues`
-- composes-with: `cangjie-m011-memory-palace`
+- composes-with: `cangjie-m011-memory-palace-survivor`
 - composes-with: `cangjie-m011-vir-bonus-first`
 
 ## 审计信息

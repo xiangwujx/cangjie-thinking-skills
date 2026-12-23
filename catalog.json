@@ -290,5 +290,27 @@
       "cangjie-m012-stimulus-not-cause",
       "cangjie-m012-talk-cannot-replace-institution"
     ]
+  },
+  "m013": {
+    "book": "如何阅读一本书·艾德勒、范多伦",
+    "skills": [
+      "cangjie-m013-analytical-three-stages",
+      "cangjie-m013-auxiliary-read-not-substitute",
+      "cangjie-m013-classify-to-ruler",
+      "cangjie-m013-common-word-meaning",
+      "cangjie-m013-criticism-four-standards",
+      "cangjie-m013-fiction-consistency-test",
+      "cangjie-m013-four-levels-ladder",
+      "cangjie-m013-four-questions-through",
+      "cangjie-m013-inspection-15min-triage",
+      "cangjie-m013-practical-book-test",
+      "cangjie-m013-proposition-chain-rebuild",
+      "cangjie-m013-reading-purpose-split",
+      "cangjie-m013-seven-step-compact",
+      "cangjie-m013-skeleton-xray",
+      "cangjie-m013-solved-unsolved-split",
+      "cangjie-m013-syntopical-five-steps",
+      "cangjie-m013-understand-before-dissent"
+    ]
   }
 }

@@ -5,7 +5,7 @@ description: |
 source_book: 《雄辩术原理》 昆体良
 source_chapter: 卷十 作家正典目录（古代文学史的经典一章）
 tags: [reading, canon, practice]
-related_skills: [cangjie-m011-imitation-cycle, cangjie-m011-composition-ceiling-out-of-model, cangjie-m004-evidence-seven-tier]
+related_skills: [cangjie-m011-imitation-cycle, cangjie-m011-out-of-model-ceiling, cangjie-m004-evidence-seven-tier]
 ---
 
 # 立一份小而硬的正典
@@ -66,7 +66,7 @@ related_skills: [cangjie-m011-imitation-cycle, cangjie-m011-composition-ceiling-
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m011-imitation-cycle` 的区别：本 skill 定"读谁"，那张定"怎么练"。
-- 与 `cangjie-m011-composition-ceiling-out-of-model` 的区别：那张防"读死"。
+- 与 `cangjie-m011-out-of-model-ceiling` 的区别：那张防"读死"。
 - 与 `cangjie-m004-evidence-seven-tier` 的区别：跨书互补，那张给证据分级。
 
 ---
@@ -119,7 +119,7 @@ related_skills: [cangjie-m011-imitation-cycle, cangjie-m011-composition-ceiling-
 ## 相关 skills
 
 - composes-with: `cangjie-m011-imitation-cycle`
-- composes-with: `cangjie-m011-composition-ceiling-out-of-model`
+- composes-with: `cangjie-m011-out-of-model-ceiling`
 - composes-with: `cangjie-m004-evidence-seven-tier`
 
 ## 审计信息

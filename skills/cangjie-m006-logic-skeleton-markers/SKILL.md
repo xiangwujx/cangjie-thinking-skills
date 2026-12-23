@@ -5,7 +5,7 @@ description: |
 source_book: 《如何成为一个会读书的人》 渡边康弘
 source_chapter: 第三章 087/092/095/100/102/106/109；M5 逻辑拆解
 tags: [logic, structure, argument]
-related_skills: [cangjie-m004-three-step-argument-map, cangjie-m006-selective-reading-by-question, cangjie-m006-prep-three-minute-talk]
+related_skills: [cangjie-m004-reason-assertion-split, cangjie-m006-selective-reading-by-question, cangjie-m006-prep-three-minute-talk]
 ---
 
 # 圈"所谓"、标"但是"、写"他问什么"
@@ -65,7 +65,7 @@ related_skills: [cangjie-m004-three-step-argument-map, cangjie-m006-selective-re
 
 ### 与相邻 skill 的区分
 
-- 与 `cangjie-m004-three-step-argument-map` 的区别：那张是完整的议题—结论—理由图谱；本 skill 只用标记词做快速骨架。
+- 与 `cangjie-m004-reason-assertion-split` 的区别：那张是完整的议题—结论—理由图谱；本 skill 只用标记词做快速骨架。
 - 与 `cangjie-m006-selective-reading-by-question` 的区别：那张选段；本 skill 拆段。
 - 与 `cangjie-m006-finger-guide-and-diagonal` 的区别：那张靠版式建图；本 skill 靠语言标记。
 
@@ -118,7 +118,7 @@ related_skills: [cangjie-m004-three-step-argument-map, cangjie-m006-selective-re
 
 ## 相关 skills
 
-- composes-with: `cangjie-m004-three-step-argument-map`
+- composes-with: `cangjie-m004-reason-assertion-split`
 - composes-with: `cangjie-m006-selective-reading-by-question`
 - composes-with: `cangjie-m006-prep-three-minute-talk`
 
