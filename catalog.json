@@ -107,5 +107,30 @@
       "cangjie-m004-ten-step-pipeline",
       "cangjie-m004-value-assumption-expose"
     ]
+  },
+  "m005": {
+    "book": "《批判性思维》 查尔斯·塔珀",
+    "skills": [
+      "cangjie-m005-authority-legit-check",
+      "cangjie-m005-burden-of-proof-placement",
+      "cangjie-m005-clarity-four-requirements",
+      "cangjie-m005-credibility-two-ends",
+      "cangjie-m005-debias-by-process",
+      "cangjie-m005-deductive-inductive-two-rulers",
+      "cangjie-m005-ecosystem-literacy-upgrade",
+      "cangjie-m005-emotion-context-downgrade",
+      "cangjie-m005-fallacy-four-families",
+      "cangjie-m005-five-question-checklist",
+      "cangjie-m005-framing-effect-check",
+      "cangjie-m005-inference-to-best-explanation",
+      "cangjie-m005-metacognition-confidence-grade",
+      "cangjie-m005-position-values-guard",
+      "cangjie-m005-premise-contamination-first",
+      "cangjie-m005-real-argument-drill",
+      "cangjie-m005-rebuild-before-critique",
+      "cangjie-m005-self-suspicion-first",
+      "cangjie-m005-three-step-argument-map",
+      "cangjie-m005-toulmin-six-elements"
+    ]
   }
 }
