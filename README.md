@@ -3,10 +3,10 @@
 从「名著简牍」思维方法与表达沟通批次的解析稿出发，为每本名著蒸馏一批可迁移的方法论 skill。
 每个 skill 是一个独立目录 `skills/cangjie-mNNN-<slug>/SKILL.md`，含 frontmatter、六段正文（R/I/A1/A2/E/B）、相关 skills 与审计信息。
 
-- 本次已完成 **9 本 / 181 个 Skill**；剩余 14 本未蒸馏，清单见文末。
+- 本次已完成 **10 本 / 199 个 Skill**；剩余 13 本未蒸馏，清单见文末。
 - 源稿目录：`E:\吴翔\书籍\哲学书\名著简牍\思维方法与表达沟通\`（同名 .md 与 .docx 并存时取 .md）
-- 已完成书籍：9 本（编号 m001–m009）
-- 已完成 Skill：181 个（每本 7 个为下限，实际多为 18–29 个）
+- 已完成书籍：10 本（编号 m001–m010）
+- 已完成 Skill：199 个（每本 7 个为下限，实际多为 18–29 个）
 - 蒸馏日期：2026-12-23 起
 - 生成规范：见 `GEN_SPEC.md`
 
@@ -23,12 +23,12 @@
 | m007 | 弗朗西斯·培根《论读书》 | m007-aphorism-rhetoric-audit, m007-four-cautions-translate, m007-maxim-to-rule-translation, m007-nine-skim-one-chew, m007-no-purpose-fallback, m007-pedantry-vs-rigor, m007-quote-with-context, m007-read-talk-write-triangle, m007-subject-character-conditional, m007-three-excess-bounds, m007-three-line-note, m007-three-question-reading, m007-three-tier-allocation, m007-three-uses-positioning |
 | m008 | 洪兰《讲理就好》 | m008-alternative-explanation-forcing, m008-audit-the-book-itself, m008-common-sense-calibration, m008-conclusion-grading-action, m008-emotion-scan-first, m008-family-reason-culture, m008-heart-before-institution, m008-mechanism-question, m008-media-autopsy-title, m008-nine-step-loop, m008-pedagogy-no-rush, m008-rational-packaging-recognition, m008-review-rumor-atlas, m008-science-spirit-three-habits, m008-source-position-audit, m008-three-question-check, m008-use-it-or-lose-it, m008-voice-civil-discourse |
 | m009 | 演讲的力量·克里斯·安德森 | m009-beyond-word-show, m009-connection-disarm-first, m009-explain-vs-persuade, m009-five-part-structure, m009-five-tools-by-gift-nature, m009-four-traps-posture, m009-gift-not-performance, m009-knowledge-curse-unpack, m009-meaning-layer-audit, m009-nervousness-as-tool, m009-occasion-transfer-table, m009-opening-ending-anchor, m009-rehearsal-as-risk-audit, m009-script-memorize-or-not, m009-single-throughline, m009-slide-not-teleprompter, m009-story-has-plot, m009-voice-and-presence, m009-vulnerability-not-pity |
+| m010 | 思辨与立场·理查德·保罗、琳达·埃尔德 | m010-assumption-column-not-empty, m010-checklist-not-conclusion, m010-egocentric-diagnosis, m010-eight-elements-decompose, m010-emotion-as-signal, m010-fairness-cannot-be-weaponized, m010-five-step-thinking-protocol, m010-hidden-premise-three-checks, m010-misdiagnosis-boundary, m010-nine-standards-audit, m010-purpose-question-swap-check, m010-seven-traits-checklist, m010-stage-model-as-ladder, m010-standard-as-question-not-scale, m010-strong-vs-weak-critical, m010-transfer-boundary, m010-tri-function-mind, m010-weekly-one-judgment-practice |
 
-## 待续书目（14 本，尚未蒸馏）
+## 待续书目（13 本，尚未蒸馏）
 
 | 编号 | 文件 |
 |---|---|
-| m010 | 理查德·保罗、琳达·埃尔德《思辨与立场》.md |
 | m011 | 马库斯·法比乌斯·昆体良《雄辩术原理》@.md |
 | m012 | 马歇尔·卢森堡《非暴力沟通》Y.md |
 | m013 | 莫提默·艾德勒《如何阅读一本书》.md |

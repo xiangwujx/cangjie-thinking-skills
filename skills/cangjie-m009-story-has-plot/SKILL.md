@@ -5,7 +5,7 @@ description: |
 source_book: 《演讲的力量》 克里斯·安德森
 source_chapter: 第六章 叙述：故事的强大魅力
 tags: [storytelling, evidence, teaching]
-related_skills: [cangjie-m009-five-tools-by-gift-nature, cangjie-m009-explain-vs-persuade, cangjie-m008-survivor-bias-author-story]
+related_skills: [cangjie-m009-five-tools-by-gift-nature, cangjie-m009-explain-vs-persuade, cangjie-m006-survivor-bias-author-story]
 ---
 
 # 没有转折的不是故事，是日志
@@ -66,7 +66,7 @@ related_skills: [cangjie-m009-five-tools-by-gift-nature, cangjie-m009-explain-vs
 
 - 与 `cangjie-m009-five-tools-by-gift-nature` 的区别：那张选工具，本 skill 展开"叙述"这一件。
 - 与 `cangjie-m009-explain-vs-persuade` 的区别：那张辨解释与说服，本 skill 管故事。
-- 与 `cangjie-m008-survivor-bias-author-story` 的区别：跨书互补，那张审"成功者自述"的偏差。
+- 与 `cangjie-m006-survivor-bias-author-story` 的区别：跨书互补，那张审"成功者自述"的偏差。
 
 ---
 
@@ -120,7 +120,7 @@ related_skills: [cangjie-m009-five-tools-by-gift-nature, cangjie-m009-explain-vs
 
 - composes-with: `cangjie-m009-five-tools-by-gift-nature`
 - composes-with: `cangjie-m009-explain-vs-persuade`
-- composes-with: `cangjie-m008-survivor-bias-author-story`
+- composes-with: `cangjie-m006-survivor-bias-author-story`
 
 ## 审计信息
 - **三重验证**：V1 △（第六章章题与解析稿归纳，原书细节未逐字核校）／V2 ✓（可外推至总结、宣讲、培训、路演、分享）／V3 ✓（判据「是否有一个人＋一个转折＋一句回扣」——缺回扣即装饰）

@@ -5,7 +5,7 @@ description: |
 source_book: 《演讲的力量》 克里斯·安德森
 source_chapter: 第十七章 声音和仪态（异文"声音和在场"）；第十八章 全谱演讲
 tags: [delivery, voice, body]
-related_skills: [cangjie-m009-nervousness-as-tool, cangjie-m009-script-memorize-or-not, cangjie-m001-nonverbal-congruence]
+related_skills: [cangjie-m009-nervousness-as-tool, cangjie-m009-script-memorize-or-not, cangjie-m001-nonverbal-not-mindreading]
 ---
 
 # 声音与在场：三项可控
@@ -67,7 +67,7 @@ related_skills: [cangjie-m009-nervousness-as-tool, cangjie-m009-script-memorize-
 
 - 与 `cangjie-m009-nervousness-as-tool` 的区别：那张管上台前状态，本 skill 管台上呈现。
 - 与 `cangjie-m009-script-memorize-or-not` 的区别：那张管稿型，本 skill 管发声与身体。
-- 与 `cangjie-m001-nonverbal-congruence` 的区别：跨书互补，那张讲非言语与言语的一致性。
+- 与 `cangjie-m001-nonverbal-not-mindreading` 的区别：跨书互补，那张讲非言语与言语的一致性。
 
 ---
 
@@ -120,7 +120,7 @@ related_skills: [cangjie-m009-nervousness-as-tool, cangjie-m009-script-memorize-
 
 - composes-with: `cangjie-m009-nervousness-as-tool`
 - composes-with: `cangjie-m009-script-memorize-or-not`
-- composes-with: `cangjie-m001-nonverbal-congruence`
+- composes-with: `cangjie-m001-nonverbal-not-mindreading`
 
 ## 审计信息
 - **三重验证**：V1 △（第十七、十八章章题与解析稿归纳，原书细节未逐字核校）／V2 ✓（可外推至述职、答辩、公开课、宣讲、主持）／V3 ✓（判据「是否有三处标注的停顿」——无停顿即仍在念）

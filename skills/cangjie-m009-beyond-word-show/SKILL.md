@@ -5,7 +5,7 @@ description: |
 source_book: 《演讲的力量》 克里斯·安德森
 source_chapter: 第九章 展示；第十章 视觉资料（A8）
 tags: [visuals, slides, clarity]
-related_skills: [cangjie-m009-slide-not-teleprompter, cangjie-m009-five-tools-by-gift-nature, cangjie-m014-visual-encoding]
+related_skills: [cangjie-m009-slide-not-teleprompter, cangjie-m009-five-tools-by-gift-nature, cangjie-m002-sensory-detail-engine]
 ---
 
 # 只让嘴巴做不好的事上屏幕
@@ -67,7 +67,7 @@ related_skills: [cangjie-m009-slide-not-teleprompter, cangjie-m009-five-tools-by
 
 - 与 `cangjie-m009-slide-not-teleprompter` 的区别：那张专注"幻灯片 vs 讲稿"的定位问题，本 skill 管"什么内容该上屏"。
 - 与 `cangjie-m009-five-tools-by-gift-nature` 的区别：展示是五工具之一，本 skill 是其细化。
-- 与 `cangjie-m014-visual-encoding` 的区别：跨书互补，那张讲图形编码规则。
+- 与 `cangjie-m002-sensory-detail-engine` 的区别：跨书互补，那张讲图形编码规则。
 
 ---
 
@@ -120,7 +120,7 @@ related_skills: [cangjie-m009-slide-not-teleprompter, cangjie-m009-five-tools-by
 
 - composes-with: `cangjie-m009-slide-not-teleprompter`
 - composes-with: `cangjie-m009-five-tools-by-gift-nature`
-- composes-with: `cangjie-m014-visual-encoding`
+- composes-with: `cangjie-m002-sensory-detail-engine`
 
 ## 审计信息
 - **三重验证**：V1 ✓（摘录页第九章原句、M4 批判、B 段易误读）／V2 ✓（可外推至汇报、科普、物料、路演、课件）／V3 ✓（判据「每页是否有且仅有一句结论」——满页文字即未克制）

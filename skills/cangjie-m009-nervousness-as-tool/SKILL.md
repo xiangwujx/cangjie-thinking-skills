@@ -5,7 +5,7 @@ description: |
 source_book: 《演讲的力量》 克里斯·安德森
 source_chapter: 第十五章 心理准备；第十六章 装备（A8；台上五事）
 tags: [nervousness, delivery, preparation]
-related_skills: [cangjie-m009-rehearsal-as-risk-audit, cangjie-m009-opening-ending-anchor, cangjie-m001-manage-anxiety-before-speaking]
+related_skills: [cangjie-m009-rehearsal-as-risk-audit, cangjie-m009-opening-ending-anchor, cangjie-m001-emotion-naming-pause-return]
 ---
 
 # 紧张不消，可改用途
@@ -67,7 +67,7 @@ related_skills: [cangjie-m009-rehearsal-as-risk-audit, cangjie-m009-opening-endi
 
 - 与 `cangjie-m009-rehearsal-as-risk-audit` 的区别：那张排内容与时长之险，本 skill 管生理与心理状态。
 - 与 `cangjie-m009-opening-ending-anchor` 的区别：那张管首尾设计，本 skill 管开场三十秒的状态。
-- 与 `cangjie-m001-manage-anxiety-before-speaking` 的区别：跨书互补，那张给沟通焦虑的识别与分级。
+- 与 `cangjie-m001-emotion-naming-pause-return` 的区别：跨书互补，那张给沟通焦虑的识别与分级。
 
 ---
 
@@ -120,7 +120,7 @@ related_skills: [cangjie-m009-rehearsal-as-risk-audit, cangjie-m009-opening-endi
 
 - composes-with: `cangjie-m009-rehearsal-as-risk-audit`
 - composes-with: `cangjie-m009-opening-ending-anchor`
-- composes-with: `cangjie-m001-manage-anxiety-before-speaking`
+- composes-with: `cangjie-m001-emotion-naming-pause-return`
 
 ## 审计信息
 - **三重验证**：V1 ✓（第十五、十六章章题、A8 台上五事、批判）／V2 ✓（可外推至竞聘、发言、公开课、述职、主持）／V3 ✓（判据「是否做过一次设备预检」——未试设备则准备不足）

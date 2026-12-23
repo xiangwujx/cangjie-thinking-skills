@@ -5,7 +5,7 @@ description: |
 source_book: 《演讲的力量》 克里斯·安德森
 source_chapter: 第十一章 演讲稿：背还是不背（A8）
 tags: [script, delivery, preparation]
-related_skills: [cangjie-m009-rehearsal-as-risk-audit, cangjie-m009-slide-not-teleprompter, cangjie-m022-memory-for-speech]
+related_skills: [cangjie-m009-rehearsal-as-risk-audit, cangjie-m009-slide-not-teleprompter, cangjie-m006-recall-after-close]
 ---
 
 # 要么逐字，要么关键词，别背一半
@@ -65,7 +65,7 @@ related_skills: [cangjie-m009-rehearsal-as-risk-audit, cangjie-m009-slide-not-te
 
 - 与 `cangjie-m009-rehearsal-as-risk-audit` 的区别：本 skill 定稿型，那张定练法。
 - 与 `cangjie-m009-slide-not-teleprompter` 的区别：那张管页面与稿的分工。
-- 与 `cangjie-m022-memory-for-speech` 的区别：跨书互补，那张给记忆术。
+- 与 `cangjie-m006-recall-after-close` 的区别：跨书互补，那张给记忆术。
 
 ---
 
@@ -118,7 +118,7 @@ related_skills: [cangjie-m009-rehearsal-as-risk-audit, cangjie-m009-slide-not-te
 
 - composes-with: `cangjie-m009-rehearsal-as-risk-audit`
 - composes-with: `cangjie-m009-slide-not-teleprompter`
-- composes-with: `cangjie-m022-memory-for-speech`
+- composes-with: `cangjie-m006-recall-after-close`
 
 ## 审计信息
 - **三重验证**：V1 ✓（第十一章章题、A8 与批判）／V2 ✓（可外推至述职、致辞、宣讲、录课、仪式讲话）／V3 ✓（判据「是否只选定一种稿型」——混合即背一半）

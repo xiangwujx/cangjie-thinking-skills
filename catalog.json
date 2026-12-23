@@ -224,5 +224,28 @@
       "cangjie-m009-voice-and-presence",
       "cangjie-m009-vulnerability-not-pity"
     ]
+  },
+  "m010": {
+    "book": "思辨与立场·理查德·保罗、琳达·埃尔德",
+    "skills": [
+      "cangjie-m010-assumption-column-not-empty",
+      "cangjie-m010-checklist-not-conclusion",
+      "cangjie-m010-egocentric-diagnosis",
+      "cangjie-m010-eight-elements-decompose",
+      "cangjie-m010-emotion-as-signal",
+      "cangjie-m010-fairness-cannot-be-weaponized",
+      "cangjie-m010-five-step-thinking-protocol",
+      "cangjie-m010-hidden-premise-three-checks",
+      "cangjie-m010-misdiagnosis-boundary",
+      "cangjie-m010-nine-standards-audit",
+      "cangjie-m010-purpose-question-swap-check",
+      "cangjie-m010-seven-traits-checklist",
+      "cangjie-m010-stage-model-as-ladder",
+      "cangjie-m010-standard-as-question-not-scale",
+      "cangjie-m010-strong-vs-weak-critical",
+      "cangjie-m010-transfer-boundary",
+      "cangjie-m010-tri-function-mind",
+      "cangjie-m010-weekly-one-judgment-practice"
+    ]
   }
 }

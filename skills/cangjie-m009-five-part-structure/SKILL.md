@@ -5,7 +5,7 @@ description: |
 source_book: 《演讲的力量》 克里斯·安德森
 source_chapter: 第四章 主线（五段式结构）
 tags: [structure, outline, speaking]
-related_skills: [cangjie-m009-single-throughline, cangjie-m009-opening-ending-anchor, cangjie-m003-scqa-structure]
+related_skills: [cangjie-m009-single-throughline, cangjie-m009-opening-ending-anchor, cangjie-m004-issue-conclusion-locate]
 ---
 
 # 五段就够，不要第六段
@@ -66,7 +66,7 @@ related_skills: [cangjie-m009-single-throughline, cangjie-m009-opening-ending-an
 
 - 与 `cangjie-m009-single-throughline` 的区别：那张给一句话，本 skill 给五个框。
 - 与 `cangjie-m009-opening-ending-anchor` 的区别：那张精细处理首尾两句，本 skill 管全篇骨架。
-- 与 `cangjie-m003-scqa-structure` 的区别：跨书互补，那张以"情境—冲突—问题—答案"起势。
+- 与 `cangjie-m004-issue-conclusion-locate` 的区别：跨书互补，那张以"情境—冲突—问题—答案"起势。
 
 ---
 
@@ -119,7 +119,7 @@ related_skills: [cangjie-m009-single-throughline, cangjie-m009-opening-ending-an
 
 - composes-with: `cangjie-m009-single-throughline`
 - composes-with: `cangjie-m009-opening-ending-anchor`
-- composes-with: `cangjie-m003-scqa-structure`
+- composes-with: `cangjie-m004-issue-conclusion-locate`
 
 ## 审计信息
 - **三重验证**：V1 ✓（摘录页第四章五段式原句、A4 批判）／V2 ✓（可外推至汇报、答辩、宣讲、授课、提案）／V3 ✓（判据「五段是否各自一句可述」——段内超五句即未压缩）
