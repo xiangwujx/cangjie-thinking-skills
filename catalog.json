@@ -497,5 +497,28 @@
       "cangjie-m021-truth-knowledge-belief-split",
       "cangjie-m021-unexamined-belief-cage"
     ]
+  },
+  "m022": {
+    "book": "亚里士多德《修辞学》",
+    "skills": [
+      "cangjie-m022-arrangement-four-parts",
+      "cangjie-m022-audience-type-expectation",
+      "cangjie-m022-clarity-first-rhetoric",
+      "cangjie-m022-eikos-probable-domain",
+      "cangjie-m022-emotion-state-object-cause",
+      "cangjie-m022-enthymeme-omitted-premise",
+      "cangjie-m022-ethics-rhetoric-not-manipulation",
+      "cangjie-m022-ethos-three-credibility",
+      "cangjie-m022-metaphor-near-not-far",
+      "cangjie-m022-order-scene-first",
+      "cangjie-m022-paradigm-example-inference",
+      "cangjie-m022-prepon-fitness-not-flattery",
+      "cangjie-m022-rhetoric-as-techne",
+      "cangjie-m022-three-dispute-types-split",
+      "cangjie-m022-three-engine-persuasion",
+      "cangjie-m022-three-speech-kinds",
+      "cangjie-m022-topics-checklist-no-omission",
+      "cangjie-m022-weakest-link-no-verdict"
+    ]
   }
 }
