@@ -675,5 +675,18 @@
    "cangjie-m033-institution-shapes-theory",
    "cangjie-m033-teaching-drives-grammar"
   ]
+ },
+ "m034": {
+  "book": "雅各布森《语言学与诗学》",
+  "skills": [
+   "cangjie-m034-six-factors-six-functions",
+   "cangjie-m034-poetic-function-marker",
+   "cangjie-m034-dominant-decides",
+   "cangjie-m034-parallelism-detect",
+   "cangjie-m034-metaphor-axis",
+   "cangjie-m034-translation-form-loss",
+   "cangjie-m034-metalanguage-check",
+   "cangjie-m034-contact-maintenance"
+  ]
  }
 }
