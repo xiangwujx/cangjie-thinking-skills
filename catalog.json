@@ -557,5 +557,44 @@
    "cangjie-m024-type-comparison-no-rank",
    "cangjie-m024-linguistic-index-culture"
   ]
+ },
+ "m025": {
+  "book": "本杰明·李·沃尔夫《论语言、思维和现实》",
+  "skills": [
+   "cangjie-m025-grammar-as-background-program",
+   "cangjie-m025-cryptotype-hidden-category",
+   "cangjie-m025-colored-not-caused",
+   "cangjie-m025-sae-standard-average-european",
+   "cangjie-m025-harbor-not-prison",
+   "cangjie-m025-hopi-time-controversy",
+   "cangjie-m025-essays-not-system",
+   "cangjie-m025-naming-behavior-chain"
+  ]
+ },
+ "m026": {
+  "book": "段玉裁《说文解字注》",
+  "skills": [
+   "cangjie-m026-four-step-zhu-method",
+   "cangjie-m026-form-sound-sense-mutual",
+   "cangjie-m026-benyi-yinshen-jiajie",
+   "cangjie-m026-distinguish-text-layers",
+   "cangjie-m026-recover-old-text-by-collation",
+   "cangjie-m026-yixu-zhuxu-mutual",
+   "cangjie-m026-read-commentary-not-dictionary",
+   "cangjie-m026-anchor-by-bu-zi-zhu"
+  ]
+ },
+ "m027": {
+  "book": "费尔迪南·德·索绪尔《普通语言学教程》",
+  "skills": [
+   "cangjie-m027-langue-vs-parole",
+   "cangjie-m027-arbitrary-sign",
+   "cangjie-m027-linearity-of-signifier",
+   "cangjie-m027-value-by-difference",
+   "cangjie-m027-system-freeze-synchronic",
+   "cangjie-m027-syntagm-paradigm",
+   "cangjie-m027-form-not-substance",
+   "cangjie-m027-compiled-classic-caution"
+  ]
  }
 }
