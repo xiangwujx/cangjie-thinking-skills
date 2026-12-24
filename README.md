@@ -61,6 +61,7 @@
 | m045 | 叶圣陶、夏丏尊《文心》 | m045-teach-to-not-teach, m045-write-from-life, m045-plain-language-first, m045-revise-by-reading-aloud, m045-reading-feeds-writing, m045-learn-in-real-tasks, m045-teacher-as-companion, m045-textbook-must-be-alive |
 | m046 | 赫尔德《论语言的起源》 | m046-reflective-not-invented, m046-reflect-as-core, m046-sense-and-sound, m046-hear-the-whole, m046-language-is-movement, m046-origin-as-organic, m046-argue-by-refutation, m046-steelman-opponent |
 | m047 | 约翰·莱昂斯《语义学》 | m047-meaning-in-three-strata, m047-value-by-relations, m047-decompose-into-components, m047-sentence-above-word, m047-context-fills-gap, m047-say-does-three-acts, m047-sort-ambiguity, m047-prototype-center |
+| m048 | 埃姆·格里芬《初识传播学》 | m048-communication-as-response, m048-theory-as-guess, m048-empirical-vs-interpretive, m048-match-yardstick, m048-seven-traditions, m048-critique-completes, m048-case-makes-theory-live, m048-map-not-territory |
 
 ## 待续书目（0 本，尚未蒸馏）
 
