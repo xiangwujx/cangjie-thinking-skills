@@ -831,5 +831,18 @@
    "cangjie-m045-teacher-as-companion",
    "cangjie-m045-textbook-must-be-alive"
   ]
+ },
+ "m046": {
+  "book": "赫尔德《论语言的起源》",
+  "skills": [
+   "cangjie-m046-reflective-not-invented",
+   "cangjie-m046-reflect-as-core",
+   "cangjie-m046-sense-and-sound",
+   "cangjie-m046-hear-the-whole",
+   "cangjie-m046-language-is-movement",
+   "cangjie-m046-origin-as-organic",
+   "cangjie-m046-argue-by-refutation",
+   "cangjie-m046-steelman-opponent"
+  ]
  }
 }
