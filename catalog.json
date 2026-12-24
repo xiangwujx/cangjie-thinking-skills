@@ -818,5 +818,18 @@
    "cangjie-m044-beware-late-forms",
    "cangjie-m044-one-word-one-entry-discipline"
   ]
+ },
+ "m045": {
+  "book": "叶圣陶、夏丏尊《文心》",
+  "skills": [
+   "cangjie-m045-teach-to-not-teach",
+   "cangjie-m045-write-from-life",
+   "cangjie-m045-plain-language-first",
+   "cangjie-m045-revise-by-reading-aloud",
+   "cangjie-m045-reading-feeds-writing",
+   "cangjie-m045-learn-in-real-tasks",
+   "cangjie-m045-teacher-as-companion",
+   "cangjie-m045-textbook-must-be-alive"
+  ]
  }
 }
