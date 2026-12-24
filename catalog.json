@@ -896,5 +896,18 @@
    "cangjie-m050-reversal-pattern",
    "cangjie-m050-probe-not-doctrine"
   ]
+ },
+ "m051": {
+  "book": "波兹曼《娱乐至死》",
+  "skills": [
+   "cangjie-m051-medium-is-metaphor",
+   "cangjie-m051-form-over-content",
+   "cangjie-m051-no-context-no-seriousness",
+   "cangjie-m051-entertainment-as-frame",
+   "cangjie-m051-literacy-shapes-mind",
+   "cangjie-m051-huxley-not-orwell",
+   "cangjie-m051-technology-not-neutral",
+   "cangjie-m051-ask-what-it-changes"
+  ]
  }
 }

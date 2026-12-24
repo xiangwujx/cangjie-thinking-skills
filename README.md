@@ -64,6 +64,7 @@
 | m048 | 埃姆·格里芬《初识传播学》 | m048-communication-as-response, m048-theory-as-guess, m048-empirical-vs-interpretive, m048-match-yardstick, m048-seven-traditions, m048-critique-completes, m048-case-makes-theory-live, m048-map-not-territory |
 | m049 | 拉斯韦尔《社会传播的结构与功能》 | m049-five-questions-division, m049-macro-not-message, m049-three-functions, m049-specialized-roles, m049-attention-frame-first, m049-value-blocks-not-noise, m049-public-vs-aggregate, m049-enlightenment-is-structural |
 | m050 | 麦克卢汉《理解媒介：论人的延伸》 | m050-medium-is-the-message, m050-extend-then-numb, m050-hot-and-cool, m050-audit-five-questions, m050-content-hides-form, m050-media-as-environment, m050-reversal-pattern, m050-probe-not-doctrine |
+| m051 | 波兹曼《娱乐至死》 | m051-medium-is-metaphor, m051-form-over-content, m051-no-context-no-seriousness, m051-entertainment-as-frame, m051-literacy-shapes-mind, m051-huxley-not-orwell, m051-technology-not-neutral, m051-ask-what-it-changes |
 
 ## 待续书目（0 本，尚未蒸馏）
 
