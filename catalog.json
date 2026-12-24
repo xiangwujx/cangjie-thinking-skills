@@ -922,5 +922,18 @@
    "cangjie-m052-articulation-chain",
    "cangjie-m052-position-not-personality"
   ]
+ },
+ "m053": {
+  "book": "施拉姆《传播学概论》",
+  "skills": [
+   "cangjie-m053-communication-as-sharing",
+   "cangjie-m053-four-functions",
+   "cangjie-m053-gatekeeping-chain",
+   "cangjie-m053-effects-spectrum",
+   "cangjie-m053-long-term-shaping",
+   "cangjie-m053-map-not-theory",
+   "cangjie-m053-conditions-must-hold",
+   "cangjie-m053-algorithm-gatekeeper"
+  ]
  }
 }

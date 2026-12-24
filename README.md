@@ -66,6 +66,7 @@
 | m050 | 麦克卢汉《理解媒介：论人的延伸》 | m050-medium-is-the-message, m050-extend-then-numb, m050-hot-and-cool, m050-audit-five-questions, m050-content-hides-form, m050-media-as-environment, m050-reversal-pattern, m050-probe-not-doctrine |
 | m051 | 波兹曼《娱乐至死》 | m051-medium-is-metaphor, m051-form-over-content, m051-no-context-no-seriousness, m051-entertainment-as-frame, m051-literacy-shapes-mind, m051-huxley-not-orwell, m051-technology-not-neutral, m051-ask-what-it-changes |
 | m052 | 霍尔《编码解码》 | m052-circuit-not-linear, m052-asymmetric-structures, m052-preferred-meaning, m052-three-positions, m052-naturalization, m052-decoding-not-receiving, m052-articulation-chain, m052-position-not-personality |
+| m053 | 施拉姆《传播学概论》 | m053-communication-as-sharing, m053-four-functions, m053-gatekeeping-chain, m053-effects-spectrum, m053-long-term-shaping, m053-map-not-theory, m053-conditions-must-hold, m053-algorithm-gatekeeper |
 
 ## 待续书目（0 本，尚未蒸馏）
 
