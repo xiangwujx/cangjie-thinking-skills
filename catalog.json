@@ -688,5 +688,18 @@
    "cangjie-m034-metalanguage-check",
    "cangjie-m034-contact-maintenance"
   ]
+ },
+ "m035": {
+  "book": "托马塞洛《人类沟通的起源》",
+  "skills": [
+   "cangjie-m035-shared-intention-primacy",
+   "cangjie-m035-joint-attention-before-words",
+   "cangjie-m035-three-motives",
+   "cangjie-m035-gesture-before-speech",
+   "cangjie-m035-usage-based-grammar",
+   "cangjie-m035-concrete-to-abstract",
+   "cangjie-m035-collaboration-not-transmission",
+   "cangjie-m035-double-species-evidence"
+  ]
  }
 }

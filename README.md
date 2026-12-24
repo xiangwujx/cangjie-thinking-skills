@@ -48,6 +48,7 @@
 | m032 | 布龙菲尔德《语言论》 | m032-phoneme-first, m032-morpheme-then-structure, m032-item-and-arrangement, m032-distribution-not-meaning, m032-meaning-not-definition, m032-change-is-regular, m032-borrowing-vs-inheritance, m032-behaviorist-caution |
 | m033 | 罗宾斯《语言学简史》 | m033-de-whig-history, m033-restore-question-first, m033-object-scope-question, m033-paradigm-split-not-progress, m033-euro-tradition-bias, m033-evidence-standard-shift, m033-institution-shapes-theory, m033-teaching-drives-grammar |
 | m034 | 雅各布森《语言学与诗学》 | m034-six-factors-six-functions, m034-poetic-function-marker, m034-dominant-decides, m034-parallelism-detect, m034-metaphor-axis, m034-translation-form-loss, m034-metalanguage-check, m034-contact-maintenance |
+| m035 | 托马塞洛《人类沟通的起源》 | m035-shared-intention-primacy, m035-joint-attention-before-words, m035-three-motives, m035-gesture-before-speech, m035-usage-based-grammar, m035-concrete-to-abstract, m035-collaboration-not-transmission, m035-double-species-evidence |
 
 ## 待续书目（0 本，尚未蒸馏）
 
