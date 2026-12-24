@@ -51,6 +51,7 @@
 | m035 | 托马塞洛《人类沟通的起源》 | m035-shared-intention-primacy, m035-joint-attention-before-words, m035-three-motives, m035-gesture-before-speech, m035-usage-based-grammar, m035-concrete-to-abstract, m035-collaboration-not-transmission, m035-double-species-evidence |
 | m036 | 乔姆斯基《句法结构》 | m036-grammar-as-generator, m036-grammaticality-not-meaning, m036-finite-state-insufficient, m036-phrase-structure-limit, m036-evaluation-procedure, m036-simplicity-decides, m036-syntax-autonomy, m036-counterexample-upgrades-model |
 | m037 | 莱考夫《女人、火与危险事物》 | m037-categories-are-clusters, m037-basic-level-first, m037-image-schema-bodily, m037-metaphor-maps-domains, m037-icm-models, m037-prototypes-polysemy-split, m037-objectivism-strawman, m037-bodily-experience-vs-objectivism |
+| m038 | 裘锡圭《文字学概要》 | m038-writing-serves-language, m038-morpheme-syllable-nature, m038-excavated-first, m038-structure-classify, m038-variant-and-correction, m038-script-evolution-both-ways, m038-script-reform-view, m038-ask-position-in-system |
 
 ## 待续书目（0 本，尚未蒸馏）
 
