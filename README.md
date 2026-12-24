@@ -55,6 +55,7 @@
 | m039 | 卢梭《论语言的起源》 | m039-speech-before-writing, m039-south-north-languages, m039-accent-carries-meaning, m039-music-language-one-tree, m039-language-and-domination, m039-conjectural-history-caution, m039-speech-fades-as-society-forms, m039-transparency-and-obstacle |
 | m040 | 早川《语言学的邀请》 | m040-map-is-not-territory, m040-abstraction-ladder, m040-two-valued-trap, m040-intensional-orientation, m040-dead-level-abstracting, m040-snarl-and-purr, m040-report-vs-judgment, m040-language-creates-cooperation |
 | m041 | 平克《语言本能》 | m041-language-as-instinct, m041-poverty-of-stimulus, m041-critical-period, m041-modularity-check, m041-usage-shapes-input, m041-language-shapes-thought-lite, m041-grammar-is-free, m041-explain-by-design |
+| m042 | 唐兰《中国文字学》 | m042-script-formation-three-stages, m042-six-scripts-rebuild, m042-shape-over-sound, m042-form-change-track, m042-reform-accounting, m042-script-is-not-language, m042-evidence-grade-in-scriptology, m042-learn-script-by-system |
 
 ## 待续书目（0 本，尚未蒸馏）
 

@@ -779,5 +779,18 @@
    "cangjie-m041-grammar-is-free",
    "cangjie-m041-explain-by-design"
   ]
+ },
+ "m042": {
+  "book": "唐兰《中国文字学》",
+  "skills": [
+   "cangjie-m042-script-formation-three-stages",
+   "cangjie-m042-six-scripts-rebuild",
+   "cangjie-m042-shape-over-sound",
+   "cangjie-m042-form-change-track",
+   "cangjie-m042-reform-accounting",
+   "cangjie-m042-script-is-not-language",
+   "cangjie-m042-evidence-grade-in-scriptology",
+   "cangjie-m042-learn-script-by-system"
+  ]
  }
 }
