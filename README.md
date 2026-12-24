@@ -41,6 +41,8 @@
 | m025 | 本杰明·李·沃尔夫《论语言、思维和现实》 | m025-grammar-as-background-program, m025-cryptotype-hidden-category, m025-colored-not-caused, m025-sae-standard-average-european, m025-harbor-not-prison, m025-hopi-time-controversy, m025-essays-not-system, m025-naming-behavior-chain |
 | m026 | 段玉裁《说文解字注》 | m026-four-step-zhu-method, m026-form-sound-sense-mutual, m026-benyi-yinshen-jiajie, m026-distinguish-text-layers, m026-recover-old-text-by-collation, m026-yixu-zhuxu-mutual, m026-read-commentary-not-dictionary, m026-anchor-by-bu-zi-zhu |
 | m027 | 费尔迪南·德·索绪尔《普通语言学教程》 | m027-langue-vs-parole, m027-arbitrary-sign, m027-linearity-of-signifier, m027-value-by-difference, m027-system-freeze-synchronic, m027-syntagm-paradigm, m027-form-not-substance, m027-compiled-classic-caution |
+| m028 | 弗里德里希·温格瑞尔、汉斯-尤格·施密特《认知语言学导论》 | m028-prototype-category, m028-basic-level-category, m028-embodied-metaphor, m028-figure-ground, m028-frame-script, m028-construction-integration, m028-three-views-experience-prominence-attention, m028-textbook-synthesis-caution |
+| m029 | 韩礼德《系统功能语法》 | m029-metafunctions-three, m029-transitivity-six, m029-mood-modality, m029-theme-rheme, m029-system-network-choice, m029-stratification-realization, m029-nominalization-hides-agency, m029-cohesion-devices, m029-register-genre-context |
 
 ## 待续书目（0 本，尚未蒸馏）
 

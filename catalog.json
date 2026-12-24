@@ -596,5 +596,32 @@
    "cangjie-m027-form-not-substance",
    "cangjie-m027-compiled-classic-caution"
   ]
+ },
+ "m028": {
+  "book": "弗里德里希·温格瑞尔、汉斯-尤格·施密特《认知语言学导论》",
+  "skills": [
+   "cangjie-m028-prototype-category",
+   "cangjie-m028-basic-level-category",
+   "cangjie-m028-embodied-metaphor",
+   "cangjie-m028-figure-ground",
+   "cangjie-m028-frame-script",
+   "cangjie-m028-construction-integration",
+   "cangjie-m028-three-views-experience-prominence-attention",
+   "cangjie-m028-textbook-synthesis-caution"
+  ]
+ },
+ "m029": {
+  "book": "韩礼德《系统功能语法》",
+  "skills": [
+   "cangjie-m029-metafunctions-three",
+   "cangjie-m029-transitivity-six",
+   "cangjie-m029-mood-modality",
+   "cangjie-m029-theme-rheme",
+   "cangjie-m029-system-network-choice",
+   "cangjie-m029-stratification-realization",
+   "cangjie-m029-nominalization-hides-agency",
+   "cangjie-m029-cohesion-devices",
+   "cangjie-m029-register-genre-context"
+  ]
  }
 }
