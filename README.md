@@ -54,6 +54,7 @@
 | m038 | 裘锡圭《文字学概要》 | m038-writing-serves-language, m038-morpheme-syllable-nature, m038-excavated-first, m038-structure-classify, m038-variant-and-correction, m038-script-evolution-both-ways, m038-script-reform-view, m038-ask-position-in-system |
 | m039 | 卢梭《论语言的起源》 | m039-speech-before-writing, m039-south-north-languages, m039-accent-carries-meaning, m039-music-language-one-tree, m039-language-and-domination, m039-conjectural-history-caution, m039-speech-fades-as-society-forms, m039-transparency-and-obstacle |
 | m040 | 早川《语言学的邀请》 | m040-map-is-not-territory, m040-abstraction-ladder, m040-two-valued-trap, m040-intensional-orientation, m040-dead-level-abstracting, m040-snarl-and-purr, m040-report-vs-judgment, m040-language-creates-cooperation |
+| m041 | 平克《语言本能》 | m041-language-as-instinct, m041-poverty-of-stimulus, m041-critical-period, m041-modularity-check, m041-usage-shapes-input, m041-language-shapes-thought-lite, m041-grammar-is-free, m041-explain-by-design |
 
 ## 待续书目（0 本，尚未蒸馏）
 

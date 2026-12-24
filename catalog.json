@@ -766,5 +766,18 @@
    "cangjie-m040-report-vs-judgment",
    "cangjie-m040-language-creates-cooperation"
   ]
+ },
+ "m041": {
+  "book": "平克《语言本能》",
+  "skills": [
+   "cangjie-m041-language-as-instinct",
+   "cangjie-m041-poverty-of-stimulus",
+   "cangjie-m041-critical-period",
+   "cangjie-m041-modularity-check",
+   "cangjie-m041-usage-shapes-input",
+   "cangjie-m041-language-shapes-thought-lite",
+   "cangjie-m041-grammar-is-free",
+   "cangjie-m041-explain-by-design"
+  ]
  }
 }
