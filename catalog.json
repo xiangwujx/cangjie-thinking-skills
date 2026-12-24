@@ -935,5 +935,18 @@
    "cangjie-m053-conditions-must-hold",
    "cangjie-m053-algorithm-gatekeeper"
   ]
+ },
+ "m054": {
+  "book": "李普曼《舆论》",
+  "skills": [
+   "cangjie-m054-pseudo-environment",
+   "cangjie-m054-four-gates",
+   "cangjie-m054-stereotype-economy",
+   "cangjie-m054-inside-outsider",
+   "cangjie-m054-news-not-truth",
+   "cangjie-m054-symbol-and-leader",
+   "cangjie-m054-public-as-spectator",
+   "cangjie-m054-regular-intelligence"
+  ]
  }
 }
