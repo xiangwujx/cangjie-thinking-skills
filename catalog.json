@@ -701,5 +701,18 @@
    "cangjie-m035-collaboration-not-transmission",
    "cangjie-m035-double-species-evidence"
   ]
+ },
+ "m036": {
+  "book": "乔姆斯基《句法结构》",
+  "skills": [
+   "cangjie-m036-grammar-as-generator",
+   "cangjie-m036-grammaticality-not-meaning",
+   "cangjie-m036-finite-state-insufficient",
+   "cangjie-m036-phrase-structure-limit",
+   "cangjie-m036-evaluation-procedure",
+   "cangjie-m036-simplicity-decides",
+   "cangjie-m036-syntax-autonomy",
+   "cangjie-m036-counterexample-upgrades-model"
+  ]
  }
 }
