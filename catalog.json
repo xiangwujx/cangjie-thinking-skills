@@ -623,5 +623,18 @@
    "cangjie-m029-cohesion-devices",
    "cangjie-m029-register-genre-context"
   ]
+ },
+ "m030": {
+  "book": "陆宗达《训诂简论》",
+  "skills": [
+   "cangjie-m030-gloss-as-evidence-method",
+   "cangjie-m030-sound-based-meaning",
+   "cangjie-m030-form-sound-sense-triangulate",
+   "cangjie-m030-extend-by-chain",
+   "cangjie-m030-loan-vs-extension",
+   "cangjie-m030-old-commentary-first",
+   "cangjie-m030-evidence-grading",
+   "cangjie-m030-train-question-not-memorize"
+  ]
  }
 }
