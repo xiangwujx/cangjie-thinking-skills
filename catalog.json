@@ -909,5 +909,18 @@
    "cangjie-m051-technology-not-neutral",
    "cangjie-m051-ask-what-it-changes"
   ]
+ },
+ "m052": {
+  "book": "霍尔《编码解码》",
+  "skills": [
+   "cangjie-m052-circuit-not-linear",
+   "cangjie-m052-asymmetric-structures",
+   "cangjie-m052-preferred-meaning",
+   "cangjie-m052-three-positions",
+   "cangjie-m052-naturalization",
+   "cangjie-m052-decoding-not-receiving",
+   "cangjie-m052-articulation-chain",
+   "cangjie-m052-position-not-personality"
+  ]
  }
 }
