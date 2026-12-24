@@ -13,7 +13,7 @@
 ## 输出
 每个 skill 写入：
 `<repo>\skills\cangjie-<编号段>-<slug>\SKILL.md`
-（`<repo>` 即本仓库工作副本 `...\work\cangjie-thinking-skills`）
+（`<repo>` 即本仓库工作副本 `...\work\cangjie-thought-communication-skills`）
 
 `<slug>` 为英文小写短横线命名，精准概括方法论（如 `transaction-loop-close`、`premise-audit-five`）。同书 slug 彼此不重复。
 
