@@ -805,5 +805,18 @@
    "cangjie-m043-style-differs-by-genre",
    "cangjie-m043-learn-by-cycle-not-line"
   ]
+ },
+ "m044": {
+  "book": "许慎《说文解字》",
+  "skills": [
+   "cangjie-m044-seal-as-form-basis",
+   "cangjie-m044-radical-as-order",
+   "cangjie-m044-six-scripts-as-norm",
+   "cangjie-m044-classic-as-proof",
+   "cangjie-m044-read-shuowen-with-commentary",
+   "cangjie-m044-system-not-wordlist",
+   "cangjie-m044-beware-late-forms",
+   "cangjie-m044-one-word-one-entry-discipline"
+  ]
  }
 }

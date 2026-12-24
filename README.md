@@ -57,6 +57,7 @@
 | m041 | 平克《语言本能》 | m041-language-as-instinct, m041-poverty-of-stimulus, m041-critical-period, m041-modularity-check, m041-usage-shapes-input, m041-language-shapes-thought-lite, m041-grammar-is-free, m041-explain-by-design |
 | m042 | 唐兰《中国文字学》 | m042-script-formation-three-stages, m042-six-scripts-rebuild, m042-shape-over-sound, m042-form-change-track, m042-reform-accounting, m042-script-is-not-language, m042-evidence-grade-in-scriptology, m042-learn-script-by-system |
 | m043 | 王力《古代汉语》 | m043-three-blocks-triangulate, m043-word-meaning-changes, m043-grammar-differences, m043-common-words-first, m043-read-with-commentary, m043-verify-with-contemporary-usage, m043-style-differs-by-genre, m043-learn-by-cycle-not-line |
+| m044 | 许慎《说文解字》 | m044-seal-as-form-basis, m044-radical-as-order, m044-six-scripts-as-norm, m044-classic-as-proof, m044-read-shuowen-with-commentary, m044-system-not-wordlist, m044-beware-late-forms, m044-one-word-one-entry-discipline |
 
 ## 待续书目（0 本，尚未蒸馏）
 
