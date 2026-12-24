@@ -792,5 +792,18 @@
    "cangjie-m042-evidence-grade-in-scriptology",
    "cangjie-m042-learn-script-by-system"
   ]
+ },
+ "m043": {
+  "book": "王力《古代汉语》",
+  "skills": [
+   "cangjie-m043-three-blocks-triangulate",
+   "cangjie-m043-word-meaning-changes",
+   "cangjie-m043-grammar-differences",
+   "cangjie-m043-common-words-first",
+   "cangjie-m043-read-with-commentary",
+   "cangjie-m043-verify-with-contemporary-usage",
+   "cangjie-m043-style-differs-by-genre",
+   "cangjie-m043-learn-by-cycle-not-line"
+  ]
  }
 }
