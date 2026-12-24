@@ -649,5 +649,18 @@
    "cangjie-m031-grammaticalization-lite",
    "cangjie-m031-standard-vs-description"
   ]
+ },
+ "m032": {
+  "book": "布龙菲尔德《语言论》",
+  "skills": [
+   "cangjie-m032-phoneme-first",
+   "cangjie-m032-morpheme-then-structure",
+   "cangjie-m032-item-and-arrangement",
+   "cangjie-m032-distribution-not-meaning",
+   "cangjie-m032-meaning-not-definition",
+   "cangjie-m032-change-is-regular",
+   "cangjie-m032-borrowing-vs-inheritance",
+   "cangjie-m032-behaviorist-caution"
+  ]
  }
 }

@@ -45,6 +45,7 @@
 | m029 | 韩礼德《系统功能语法》 | m029-metafunctions-three, m029-transitivity-six, m029-mood-modality, m029-theme-rheme, m029-system-network-choice, m029-stratification-realization, m029-nominalization-hides-agency, m029-cohesion-devices, m029-register-genre-context |
 | m030 | 陆宗达《训诂简论》 | m030-gloss-as-evidence-method, m030-sound-based-meaning, m030-form-sound-sense-triangulate, m030-extend-by-chain, m030-loan-vs-extension, m030-old-commentary-first, m030-evidence-grading, m030-train-question-not-memorize |
 | m031 | 吕叔湘《汉语语法分析问题》 | m031-analysis-before-system, m031-word-class-trouble, m031-layer-before-unit, m031-ambiguity-locate, m031-function-word-load, m031-topic-prominence, m031-grammaticalization-lite, m031-standard-vs-description |
+| m032 | 布龙菲尔德《语言论》 | m032-phoneme-first, m032-morpheme-then-structure, m032-item-and-arrangement, m032-distribution-not-meaning, m032-meaning-not-definition, m032-change-is-regular, m032-borrowing-vs-inheritance, m032-behaviorist-caution |
 
 ## 待续书目（0 本，尚未蒸馏）
 
