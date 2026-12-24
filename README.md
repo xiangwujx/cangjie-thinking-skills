@@ -69,6 +69,7 @@
 | m053 | 施拉姆《传播学概论》 | m053-communication-as-sharing, m053-four-functions, m053-gatekeeping-chain, m053-effects-spectrum, m053-long-term-shaping, m053-map-not-theory, m053-conditions-must-hold, m053-algorithm-gatekeeper |
 | m054 | 李普曼《舆论》 | m054-pseudo-environment, m054-four-gates, m054-stereotype-economy, m054-inside-outsider, m054-news-not-truth, m054-symbol-and-leader, m054-public-as-spectator, m054-regular-intelligence |
 | m055 | 哈贝马斯《公共领域的结构转型》 | m055-public-sphere-as-relation, m055-three-elements, m055-separation-condition, m055-representative-vs-critical, m055-literary-as-training, m055-refeudalization, m055-internal-critique, m055-normative-residue |
+| m056 | 梅罗维茨《消失的地域》 | m056-scene-as-information-system, m056-front-back-exposure, m056-fusion-not-separation, m056-merge-into-middle, m056-authority-lowered, m056-three-dimensions, m056-childhood-blurred, m056-algorithm-refusion |
 
 ## 待续书目（0 本，尚未蒸馏）
 
