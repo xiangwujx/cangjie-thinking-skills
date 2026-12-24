@@ -5,7 +5,7 @@ description: |
 source_book: 《如何阅读一本书》 莫提默·艾德勒、查尔斯·范多伦
 source_chapter: 第1章 阅读的目的；6.2 概念表
 tags: [reading, purpose, learning]
-related_skills: [cangjie-m013-four-levels-ladder, cangjie-m013-inspection-15min-triage, cangjie-m006-*]
+related_skills: [cangjie-m013-four-levels-ladder, cangjie-m013-inspection-15min-triage]
 ---
 
 # 先问为什么读，再决定怎么读
