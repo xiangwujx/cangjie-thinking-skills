@@ -714,5 +714,18 @@
    "cangjie-m036-syntax-autonomy",
    "cangjie-m036-counterexample-upgrades-model"
   ]
+ },
+ "m037": {
+  "book": "莱考夫《女人、火与危险事物》",
+  "skills": [
+   "cangjie-m037-categories-are-clusters",
+   "cangjie-m037-basic-level-first",
+   "cangjie-m037-image-schema-bodily",
+   "cangjie-m037-metaphor-maps-domains",
+   "cangjie-m037-icm-models",
+   "cangjie-m037-prototypes-polysemy-split",
+   "cangjie-m037-objectivism-strawman",
+   "cangjie-m037-bodily-experience-vs-objectivism"
+  ]
  }
 }

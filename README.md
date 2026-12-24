@@ -50,6 +50,7 @@
 | m034 | 雅各布森《语言学与诗学》 | m034-six-factors-six-functions, m034-poetic-function-marker, m034-dominant-decides, m034-parallelism-detect, m034-metaphor-axis, m034-translation-form-loss, m034-metalanguage-check, m034-contact-maintenance |
 | m035 | 托马塞洛《人类沟通的起源》 | m035-shared-intention-primacy, m035-joint-attention-before-words, m035-three-motives, m035-gesture-before-speech, m035-usage-based-grammar, m035-concrete-to-abstract, m035-collaboration-not-transmission, m035-double-species-evidence |
 | m036 | 乔姆斯基《句法结构》 | m036-grammar-as-generator, m036-grammaticality-not-meaning, m036-finite-state-insufficient, m036-phrase-structure-limit, m036-evaluation-procedure, m036-simplicity-decides, m036-syntax-autonomy, m036-counterexample-upgrades-model |
+| m037 | 莱考夫《女人、火与危险事物》 | m037-categories-are-clusters, m037-basic-level-first, m037-image-schema-bodily, m037-metaphor-maps-domains, m037-icm-models, m037-prototypes-polysemy-split, m037-objectivism-strawman, m037-bodily-experience-vs-objectivism |
 
 ## 待续书目（0 本，尚未蒸馏）
 
