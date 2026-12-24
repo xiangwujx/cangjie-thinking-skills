@@ -844,5 +844,18 @@
    "cangjie-m046-argue-by-refutation",
    "cangjie-m046-steelman-opponent"
   ]
+ },
+ "m047": {
+  "book": "约翰·莱昂斯《语义学》",
+  "skills": [
+   "cangjie-m047-meaning-in-three-strata",
+   "cangjie-m047-value-by-relations",
+   "cangjie-m047-decompose-into-components",
+   "cangjie-m047-sentence-above-word",
+   "cangjie-m047-context-fills-gap",
+   "cangjie-m047-say-does-three-acts",
+   "cangjie-m047-sort-ambiguity",
+   "cangjie-m047-prototype-center"
+  ]
  }
 }

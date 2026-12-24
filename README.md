@@ -60,6 +60,7 @@
 | m044 | 许慎《说文解字》 | m044-seal-as-form-basis, m044-radical-as-order, m044-six-scripts-as-norm, m044-classic-as-proof, m044-read-shuowen-with-commentary, m044-system-not-wordlist, m044-beware-late-forms, m044-one-word-one-entry-discipline |
 | m045 | 叶圣陶、夏丏尊《文心》 | m045-teach-to-not-teach, m045-write-from-life, m045-plain-language-first, m045-revise-by-reading-aloud, m045-reading-feeds-writing, m045-learn-in-real-tasks, m045-teacher-as-companion, m045-textbook-must-be-alive |
 | m046 | 赫尔德《论语言的起源》 | m046-reflective-not-invented, m046-reflect-as-core, m046-sense-and-sound, m046-hear-the-whole, m046-language-is-movement, m046-origin-as-organic, m046-argue-by-refutation, m046-steelman-opponent |
+| m047 | 约翰·莱昂斯《语义学》 | m047-meaning-in-three-strata, m047-value-by-relations, m047-decompose-into-components, m047-sentence-above-word, m047-context-fills-gap, m047-say-does-three-acts, m047-sort-ambiguity, m047-prototype-center |
 
 ## 待续书目（0 本，尚未蒸馏）
 
