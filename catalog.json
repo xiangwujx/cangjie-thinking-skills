@@ -883,5 +883,18 @@
    "cangjie-m049-public-vs-aggregate",
    "cangjie-m049-enlightenment-is-structural"
   ]
+ },
+ "m050": {
+  "book": "麦克卢汉《理解媒介：论人的延伸》",
+  "skills": [
+   "cangjie-m050-medium-is-the-message",
+   "cangjie-m050-extend-then-numb",
+   "cangjie-m050-hot-and-cool",
+   "cangjie-m050-audit-five-questions",
+   "cangjie-m050-content-hides-form",
+   "cangjie-m050-media-as-environment",
+   "cangjie-m050-reversal-pattern",
+   "cangjie-m050-probe-not-doctrine"
+  ]
  }
 }
