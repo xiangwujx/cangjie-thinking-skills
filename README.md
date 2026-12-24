@@ -62,6 +62,7 @@
 | m046 | 赫尔德《论语言的起源》 | m046-reflective-not-invented, m046-reflect-as-core, m046-sense-and-sound, m046-hear-the-whole, m046-language-is-movement, m046-origin-as-organic, m046-argue-by-refutation, m046-steelman-opponent |
 | m047 | 约翰·莱昂斯《语义学》 | m047-meaning-in-three-strata, m047-value-by-relations, m047-decompose-into-components, m047-sentence-above-word, m047-context-fills-gap, m047-say-does-three-acts, m047-sort-ambiguity, m047-prototype-center |
 | m048 | 埃姆·格里芬《初识传播学》 | m048-communication-as-response, m048-theory-as-guess, m048-empirical-vs-interpretive, m048-match-yardstick, m048-seven-traditions, m048-critique-completes, m048-case-makes-theory-live, m048-map-not-territory |
+| m049 | 拉斯韦尔《社会传播的结构与功能》 | m049-five-questions-division, m049-macro-not-message, m049-three-functions, m049-specialized-roles, m049-attention-frame-first, m049-value-blocks-not-noise, m049-public-vs-aggregate, m049-enlightenment-is-structural |
 
 ## 待续书目（0 本，尚未蒸馏）
 
