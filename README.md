@@ -44,6 +44,7 @@
 | m028 | 弗里德里希·温格瑞尔、汉斯-尤格·施密特《认知语言学导论》 | m028-prototype-category, m028-basic-level-category, m028-embodied-metaphor, m028-figure-ground, m028-frame-script, m028-construction-integration, m028-three-views-experience-prominence-attention, m028-textbook-synthesis-caution |
 | m029 | 韩礼德《系统功能语法》 | m029-metafunctions-three, m029-transitivity-six, m029-mood-modality, m029-theme-rheme, m029-system-network-choice, m029-stratification-realization, m029-nominalization-hides-agency, m029-cohesion-devices, m029-register-genre-context |
 | m030 | 陆宗达《训诂简论》 | m030-gloss-as-evidence-method, m030-sound-based-meaning, m030-form-sound-sense-triangulate, m030-extend-by-chain, m030-loan-vs-extension, m030-old-commentary-first, m030-evidence-grading, m030-train-question-not-memorize |
+| m031 | 吕叔湘《汉语语法分析问题》 | m031-analysis-before-system, m031-word-class-trouble, m031-layer-before-unit, m031-ambiguity-locate, m031-function-word-load, m031-topic-prominence, m031-grammaticalization-lite, m031-standard-vs-description |
 
 ## 待续书目（0 本，尚未蒸馏）
 
