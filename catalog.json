@@ -740,5 +740,18 @@
    "cangjie-m038-script-reform-view",
    "cangjie-m038-ask-position-in-system"
   ]
+ },
+ "m039": {
+  "book": "卢梭《论语言的起源》",
+  "skills": [
+   "cangjie-m039-speech-before-writing",
+   "cangjie-m039-south-north-languages",
+   "cangjie-m039-accent-carries-meaning",
+   "cangjie-m039-music-language-one-tree",
+   "cangjie-m039-language-and-domination",
+   "cangjie-m039-conjectural-history-caution",
+   "cangjie-m039-speech-fades-as-society-forms",
+   "cangjie-m039-transparency-and-obstacle"
+  ]
  }
 }
