@@ -5,7 +5,6 @@ description: |
 source_book: 乔姆斯基《句法结构》
 source_chapter: §3
 tags: [finite-state, nesting, model, limits]
-related_skills: [cangjie-m036-phrase-structure-limit, cangjie-m036-grammar-as-generator]
 ---
 
 # 只靠前后相邻，管不住嵌套
@@ -63,7 +62,6 @@ related_skills: [cangjie-m036-phrase-structure-limit, cangjie-m036-grammar-as-ge
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m036-phrase-structure-limit` 的区别：那张论证还需转换规则；本 skill 论证状态机不足。
-- 与 `cangjie-m036-grammar-as-generator` 的区别：那张讲目标；本 skill 讲装置强度。
 
 ---
 
@@ -114,7 +112,6 @@ related_skills: [cangjie-m036-phrase-structure-limit, cangjie-m036-grammar-as-ge
 ## 相关 skills
 
 - composes-with: `cangjie-m036-phrase-structure-limit`（是装置强弱论证的第一步）
-- composes-with: `cangjie-m036-grammar-as-generator`（接着论证短语结构仍不足）
 
 ## 审计信息
 - **三重验证**：V1 ✓（核心立论⑤与 §3）／V2 ✓（可外推至流程设计、协议校验、模型诊断）／V3 ✓（判据「能否构造出状态机必错的反例」）
