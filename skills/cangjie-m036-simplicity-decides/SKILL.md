@@ -5,7 +5,6 @@ description: |
 source_book: 乔姆斯基《句法结构》
 source_chapter: §6
 tags: [simplicity, evaluation, method, choice]
-related_skills: [cangjie-m036-evaluation-procedure, cangjie-m036-grammar-as-generator]
 ---
 
 # 同等覆盖下，简单的赢
@@ -63,7 +62,6 @@ related_skills: [cangjie-m036-evaluation-procedure, cangjie-m036-grammar-as-gene
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m036-evaluation-procedure` 的区别：那张讲目标层级；本 skill 讲比较标准。
-- 与 `cangjie-m036-grammar-as-generator` 的区别：那张讲装置性质；本 skill 讲择优原则。
 
 ---
 
@@ -114,7 +112,6 @@ related_skills: [cangjie-m036-evaluation-procedure, cangjie-m036-grammar-as-gene
 ## 相关 skills
 
 - composes-with: `cangjie-m036-evaluation-procedure`（简单性是评价标准）
-- composes-with: `cangjie-m036-grammar-as-generator`（评价对象为生成规则）
 
 ## 审计信息
 - **三重验证**：V1 ✓（§6 关于简单性与评价的论述）／V2 ✓（可外推至规则精简、制度瘦身、模型比较）／V3 ✓（判据「能否给出三比的具体数字」）
