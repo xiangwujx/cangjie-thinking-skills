@@ -5,7 +5,6 @@ description: |
 source_book: 乔姆斯基《句法结构》
 source_chapter: §6
 tags: [evaluation, method, simplicity, choice]
-related_skills: [cangjie-m036-simplicity-decides, cangjie-m036-grammar-as-generator]
 ---
 
 # 别追求发现法，只要会挑好的
@@ -63,7 +62,6 @@ related_skills: [cangjie-m036-simplicity-decides, cangjie-m036-grammar-as-genera
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m036-simplicity-decides` 的区别：那张讲简单性标准；本 skill 讲三级目标区分。
-- 与 `cangjie-m036-grammar-as-generator` 的区别：那张讲装置；本 skill 讲如何择优。
 
 ---
 
@@ -114,7 +112,6 @@ related_skills: [cangjie-m036-simplicity-decides, cangjie-m036-grammar-as-genera
 ## 相关 skills
 
 - composes-with: `cangjie-m036-simplicity-decides`（评价以简单性为标准）
-- composes-with: `cangjie-m036-grammar-as-generator`（评价对象是生成装置）
 
 ## 审计信息
 - **三重验证**：V1 ✓（核心立论⑧与 §6）／V2 ✓（可外推至方案选型、模型比较、评估量表）／V3 ✓（判据「能否列出备选并给出三条标准」）
