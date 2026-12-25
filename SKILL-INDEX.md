@@ -42,7 +42,6 @@
 | m033 | 罗宾斯《语言学简史》 | 8 | m033-cangjie-m033-de-whig-history, m033-cangjie-m033-restore-question-first, m033-cangjie-m033-object-scope-question, m033-cangjie-m033-paradigm-split-not-progress, m033-cangjie-m033-euro-tradition-bias, m033-cangjie-m033-evidence-standard-shift, m033-cangjie-m033-institution-shapes-theory, m033-cangjie-m033-teaching-drives-grammar |
 | m034 | 雅各布森《语言学与诗学》 | 8 | m034-cangjie-m034-six-factors-six-functions, m034-cangjie-m034-poetic-function-marker, m034-cangjie-m034-dominant-decides, m034-cangjie-m034-parallelism-detect, m034-cangjie-m034-metaphor-axis, m034-cangjie-m034-translation-form-loss, m034-cangjie-m034-metalanguage-check, m034-cangjie-m034-contact-maintenance |
 | m035 | 托马塞洛《人类沟通的起源》 | 8 | m035-cangjie-m035-shared-intention-primacy, m035-cangjie-m035-joint-attention-before-words, m035-cangjie-m035-three-motives, m035-cangjie-m035-gesture-before-speech, m035-cangjie-m035-usage-based-grammar, m035-cangjie-m035-concrete-to-abstract, m035-cangjie-m035-collaboration-not-transmission, m035-cangjie-m035-double-species-evidence |
-| m036 | 乔姆斯基《句法结构》 | 8 | m036-cangjie-m036-grammar-as-generator, m036-cangjie-m036-grammaticality-not-meaning, m036-cangjie-m036-finite-state-insufficient, m036-cangjie-m036-phrase-structure-limit, m036-cangjie-m036-evaluation-procedure, m036-cangjie-m036-simplicity-decides, m036-cangjie-m036-syntax-autonomy, m036-cangjie-m036-counterexample-upgrades-model |
 | m037 | 莱考夫《女人、火与危险事物》 | 8 | m037-cangjie-m037-categories-are-clusters, m037-cangjie-m037-basic-level-first, m037-cangjie-m037-image-schema-bodily, m037-cangjie-m037-metaphor-maps-domains, m037-cangjie-m037-icm-models, m037-cangjie-m037-prototypes-polysemy-split, m037-cangjie-m037-objectivism-strawman, m037-cangjie-m037-bodily-experience-vs-objectivism |
 | m038 | 裘锡圭《文字学概要》 | 8 | m038-cangjie-m038-writing-serves-language, m038-cangjie-m038-morpheme-syllable-nature, m038-cangjie-m038-excavated-first, m038-cangjie-m038-structure-classify, m038-cangjie-m038-variant-and-correction, m038-cangjie-m038-script-evolution-both-ways, m038-cangjie-m038-script-reform-view, m038-cangjie-m038-ask-position-in-system |
 | m039 | 卢梭《论语言的起源》 | 8 | m039-cangjie-m039-speech-before-writing, m039-cangjie-m039-south-north-languages, m039-cangjie-m039-accent-carries-meaning, m039-cangjie-m039-music-language-one-tree, m039-cangjie-m039-language-and-domination, m039-cangjie-m039-conjectural-history-caution, m039-cangjie-m039-speech-fades-as-society-forms, m039-cangjie-m039-transparency-and-obstacle |
@@ -94,7 +93,7 @@ fairness-cannot-be-weaponized → m010；fake-consensus-warning → m016；falla
 
 ### G
 
-game-as-learning → m011；gatekeeping-chain → m053；gesture-before-speech → m035；gift-not-performance → m009；gloss-as-evidence-method → m030；gold-panning-stance → m004；grabber-not-second-opening → m023；grammar-as-background-program → m025；grammar-as-generator → m036；grammar-differences → m043；grammar-is-free → m041；grammaticality-not-meaning → m036；grammaticalization-lite → m031
+game-as-learning → m011；gatekeeping-chain → m053；gesture-before-speech → m035；gift-not-performance → m009；gloss-as-evidence-method → m030；gold-panning-stance → m004；grabber-not-second-opening → m023；grammar-as-background-program → m025；grammar-differences → m043；grammar-is-free → m041；grammaticality-not-meaning → m036；grammaticalization-lite → m031
 
 ### H
 
