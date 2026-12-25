@@ -5,7 +5,6 @@ description: |
 source_book: 乔姆斯基《句法结构》
 source_chapter: §2.3；§8
 tags: [grammaticality, semantics, autonomy, method]
-related_skills: [cangjie-m036-grammar-as-generator, cangjie-m036-syntax-autonomy]
 ---
 
 # 合乎语法，不等于有意义
@@ -62,7 +61,6 @@ related_skills: [cangjie-m036-grammar-as-generator, cangjie-m036-syntax-autonomy
 ### 与相邻 skill 的区分
 
 - 与 `cangjie-m036-syntax-autonomy` 的区别：那张讲学科立场；本 skill 讲两层判定的操作。
-- 与 `cangjie-m036-grammar-as-generator` 的区别：那张讲装置；本 skill 讲判定分层。
 
 ---
 
@@ -112,7 +110,6 @@ related_skills: [cangjie-m036-grammar-as-generator, cangjie-m036-syntax-autonomy
 
 ## 相关 skills
 
-- composes-with: `cangjie-m036-grammar-as-generator`（是生成装置的判定前提）
 - composes-with: `cangjie-m036-syntax-autonomy`（句法自治的直接结论）
 
 ## 审计信息
